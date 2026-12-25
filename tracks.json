@@ -1,0 +1,93 @@
+[
+  {
+    "num": "01",
+    "song": "Lonely at the Top",
+    "artist": "J. Cole",
+    "vibe": "Isolated",
+    "side": "A"
+  },
+  {
+    "num": "02",
+    "song": "Hive",
+    "artist": "Earl Sweatshirt ft. Vince Staples",
+    "vibe": "Cold",
+    "side": "A"
+  },
+  {
+    "num": "03",
+    "song": "Inside Outside",
+    "artist": "Mac Miller",
+    "vibe": "Wandering",
+    "side": "A"
+  },
+  {
+    "num": "04",
+    "song": "Thunderhead",
+    "artist": "Richy Mitch & The Coal Miners",
+    "vibe": "Raw",
+    "side": "A"
+  },
+  {
+    "num": "05",
+    "song": "The Weatherman",
+    "artist": "Nick Folwarczny",
+    "vibe": "Reflective",
+    "side": "A"
+  },
+  {
+    "num": "06",
+    "song": "The Tree from Mount Fuji",
+    "artist": "조영욱, THE SOUNDTRACKINGS",
+    "vibe": "Cinematic",
+    "side": "A"
+  },
+  {
+    "num": "07",
+    "song": "Holocene",
+    "artist": "Bon Iver",
+    "vibe": "Humble",
+    "side": "A"
+  },
+  {
+    "num": "08",
+    "song": "Landfill",
+    "artist": "Daughter",
+    "vibe": "Desolate",
+    "side": "B"
+  },
+  {
+    "num": "09",
+    "song": "Chan Kittan",
+    "artist": "Ayushmann Khurrana",
+    "vibe": "Yearning",
+    "side": "B"
+  },
+  {
+    "num": "10",
+    "song": "Indulged Me",
+    "artist": "Moses Sumney",
+    "vibe": "Ethereal",
+    "side": "B"
+  },
+  {
+    "num": "11",
+    "song": "2000 Manyang",
+    "artist": "하근영, Cho Eun Jung",
+    "vibe": "Ambient",
+    "side": "B"
+  },
+  {
+    "num": "12",
+    "song": "Shame on the Devil",
+    "artist": "Vince Staples",
+    "vibe": "Gritty",
+    "side": "B"
+  },
+  {
+    "num": "13",
+    "song": "Waltz of Cecilia",
+    "artist": "Teesa",
+    "vibe": "Elegant",
+    "side": "B"
+  }
+]

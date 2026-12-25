@@ -1,0 +1,86 @@
+[
+  {
+    "title": "The Body",
+    "rating": 4,
+    "note": "best one this month",
+    "color": "#64748b"
+  },
+  {
+    "title": "The Chestnut Man",
+    "rating": 3,
+    "note": "Noir crime",
+    "color": "#b45309"
+  },
+  {
+    "title": "Cunk on Cinema",
+    "rating": 3,
+    "note": "Short and absurdly funny",
+    "color": "#f59e0b"
+  },
+  {
+    "title": "Shwetkali",
+    "rating": 1,
+    "note": "carry on",
+    "color": "#e2e8f0"
+  },
+  {
+    "title": "A Shop for Killers",
+    "rating": 2,
+    "note": "clean ending sequal",
+    "color": "#dc2626"
+  },
+  {
+    "title": "Lupin",
+    "rating": 2,
+    "note": "just clean ending sequal",
+    "color": "#1d4ed8"
+  },
+  {
+    "title": "Birangana",
+    "rating": 1,
+    "note": "...",
+    "color": "#be185d"
+  },
+  {
+    "title": "Ayyana Mane",
+    "rating": 1,
+    "note": "nothing more than clean ending sequal",
+    "color": "#65a30d"
+  },
+  {
+    "title": "Tower of God",
+    "rating": 2,
+    "note": "Guess it",
+    "color": "#7c3aed"
+  },
+  {
+    "title": "Kiznaiver",
+    "rating": 1,
+    "note": "typical",
+    "color": "#ec4899"
+  },
+  {
+    "title": "VisionQuest",
+    "rating": 3,
+    "note": "okay okay",
+    "color": "#a21caf"
+  },
+  {
+    "title": "Magi: Adventure of Sinbad",
+    "rating": 1,
+    "note": "Tales with magic",
+    "color": "#14b8a6"
+  },
+  {
+    "title": "American Horror Story",
+    "rating": 2,
+    "note": "13",
+    "color": "#991b1b"
+  },
+  {
+    "title": "Dark Matter",
+    "rating": 3,
+    "note": "family matter with dimensions",
+    "color": "#3b82f6"
+  }
+]

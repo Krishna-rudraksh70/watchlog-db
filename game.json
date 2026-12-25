@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Hollow Knight",
+    "status": "playing",
+    "hours": 24,
+    "startDate": "2026-11-28",
+    "endDate": null,
+    "color": "#e5383b",
+    "description": "Exploring a ruined insect kingdom.",
+    "subDetails": {
+      "Platform": "PC",
+      "Progress": "Add your progress",
+      "Rating": "Add your rating",
+      "Note": "Add a short note"
+    }
+  },
+  {
+    "name": "Stardew Valley",
+    "status": "ongoing",
+    "hours": 61,
+    "startDate": "2026-06-14",
+    "endDate": null,
+    "color": "#1f9e89",
+    "description": "Farming and village life.",
+    "subDetails": {
+      "Platform": "PC",
+      "Progress": "Add your progress",
+      "Rating": "Add your rating",
+      "Note": "Add a short note"
+    }
+  },
+  {
+    "name": "Hades",
+    "status": "finished",
+    "hours": 48,
+    "startDate": "2026-03-01",
+    "endDate": "2026-05-22",
+    "color": "#d99a1c",
+    "description": "Escaping the underworld, run by run.",
+    "subDetails": {
+      "Platform": "PC",
+      "Progress": "Add your progress",
+      "Rating": "Add your rating",
+      "Note": "Add a short note"
+    }
+  },
+  {
+    "name": "Celeste",
+    "status": "finished",
+    "hours": 12,
+    "startDate": "2026-08-09",
+    "endDate": "2026-08-30",
+    "color": "#8a4fd8",
+    "description": "Climbing a mountain.",
+    "subDetails": {
+      "Platform": "PC",
+      "Progress": "Add your progress",
+      "Rating": "Add your rating",
+      "Note": "Add a short note"
+    }
+  },
+  {
+    "name": "Elden Ring",
+    "status": "wishlist",
+    "hours": 0,
+    "startDate": null,
+    "endDate": null,
+    "color": "#3b6fd8",
+    "description": "Open-world action RPG."
+  },
+  {
+    "name": "Outer Wilds",
+    "status": "wishlist",
+    "hours": 0,
+    "startDate": null,
+    "endDate": null,
+    "color": "#d8663b",
+    "description": "Space exploration mystery."
+  }
+]

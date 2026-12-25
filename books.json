@@ -1,0 +1,150 @@
+[
+  {
+    "title": "Godaan",
+    "author": "Munsi Premchand",
+    "year": "1936",
+    "genre": "fiction",
+    "status": "reading",
+    "chapter": 6,
+    "total": 36,
+    "note": "a powerful portrait of rural life, debt and dignity.",
+    "color": "#8FB9C8"
+  },
+  {
+    "title": "Usuzumi no Hate",
+    "author": "Kyō Tarō Azuma",
+    "year": "2023",
+    "genre": "psychological horror",
+    "status": "reading",
+    "chapter": 3,
+    "total": 41,
+    "note": "a haunting journey through ruin, memory and the fragile remains of hope.",
+    "color": "#6E7075"
+  },
+  {
+    "title": "Why the Poor Don't Kill Us",
+    "author": "George Scialabba",
+    "year": "2013",
+    "genre": "political essays",
+    "status": "reading",
+    "chapter": 23,
+    "total": 151,
+    "note": "sharp reflections on class, power and the strange endurance of inequality.",
+    "color": "#a291a8"
+  },
+  {
+    "title": "The Climber",
+    "author": "Shin-ichi Sakamoto",
+    "year": "2007",
+    "genre": "psychological drama",
+    "status": "reading",
+    "chapter": 19,
+    "total": 170,
+    "note": "an intense ascent into solitude, obsession and self-discovery.",
+    "color": "#4e615f"
+  },
+  {
+    "title": "Billy Bat",
+    "author": "Naoki Urasawa",
+    "year": "2008",
+    "genre": "mystery thriller",
+    "status": "reading",
+    "chapter": 69,
+    "total": 165,
+    "note": "a labyrinth of conspiracy, history and fate drawn through a mysterious symbol.",
+    "color": "#D9C27A"
+  },
+  {
+    "title": "The Prince",
+    "author": "Niccolò Machiavelli",
+    "year": "1532",
+    "genre": "political philosophy",
+    "status": "soon",
+    "note": "a ruthless meditation on power, ambition and survival in politics.",
+    "color": "#77437c"
+  },
+  {
+    "title": "We Come Here to Starve",
+    "author": "Alyson Leigh Rosenfeld",
+    "year": "2024",
+    "genre": "poetry",
+    "status": "soon",
+    "note": "raw and intimate pieces on hunger, longing and emotional survival.",
+    "color": "#eb8055"
+  },
+  {
+    "title": "The Heart of a Dog",
+    "author": "Mikhail Bulgakov",
+    "year": "1925",
+    "genre": "satire",
+    "status": "soon",
+    "note": "a darkly comic tale of science, class and human absurdity.",
+    "color": "#b37d1a"
+  },
+  {
+    "title": "Paingod and Other Delusions",
+    "author": "Harlan Ellison",
+    "year": "1965",
+    "genre": "science fiction",
+    "status": "reading",
+    "chapter": 1,
+    "total": 10,
+    "note": "a fierce collection of dark visions, human extremes and Ellison's restless imagination.",
+    "color": "#7A4B3A"
+  },
+  {
+    "title": "w0rldtr33",
+    "author": "James Tynion IV",
+    "year": "2023",
+    "genre": "horror",
+    "status": "reading",
+    "chapter": 3,
+    "total": 16,
+    "note": "the internet has a dark side that bleeds Tynion weaponises Y2K dread and turns the Undernet into something genuinely infectious.",
+    "color": "#1A2E1A"
+  },
+  {
+    "title": "The Silver Coin",
+    "author": "Michael Walsh",
+    "year": "2021",
+    "genre": "horror anthology",
+    "status": "reading",
+    "chapter": 0,
+    "total": 15,
+    "note": "one artist, a rotating cast of writers, one cursed coin every issue a self-contained trap that springs shut in the final pages.",
+    "color": "#8C8C7A"
+  },
+  {
+    "title": "Razorblades",
+    "author": "James Tynion IV & Steve Foxe",
+    "year": "2021",
+    "genre": "horror anthology",
+    "status": "reading",
+    "chapter": 0,
+    "total": 5,
+    "note": "self-published terror from the margins bodies in washing machines, monsters in closets and a hunger to remake what horror comics can be.",
+    "color": "#3D0000"
+  },
+  {
+    "title": "Smoking Behind the Supermarket with You",
+    "author": "Jinushi",
+    "year": "2022",
+    "genre": "romantic comedy",
+    "status": "reading",
+    "chapter": 20,
+    "total": 62,
+    "note": "an overworked salaryman, a borrowed lighter and the strange intimacy of a smoke break shared with a stranger.",
+    "color": "#4A6B5B"
+  },
+  {
+    "title": "We did it",
+    "author": "Kaneshiro Muneyuki",
+    "year": "2022",
+    "genre": "romantic comedy Drama Slice_of_life",
+    "status": "reading",
+    "chapter": 1,
+    "total": 87,
+    "note": "Carefree to dayfree.",
+    "color": "#4A6B5B"
+  }
+]
