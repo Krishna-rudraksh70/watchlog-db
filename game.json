@@ -1,80 +1,257 @@
 [
   {
-    "name": "Hollow Knight",
+    "name": "Grand Theft Auto: San Andreas",
+    "status": "finished",
+    "hours": 18,
+    "startDate": "2026-08-16",
+    "endDate": "2026-09-22",
+    "color": "#f77f00",
+    "description": "Grand Theft Auto: San Andreas is an action-adventure game developed by Rockstar North and published by Rockstar Games released on 26 October 2004. Played mainly in third person, it follows Carl CJ Johnson, who returns to Los Santos in 1992 after five years in Liberty City following the murder of his mother. There, he finds his family divided and his old gang, the Grove Street Families badly weakened. Framed for murder by corrupt police officers Frank Tenpenny and Eddie Pulaski, CJ way on a journey across the state of San Andreas, including the cities of San Fierro and Las Venturas, to rebuild his life, save his family and reclaim his neighbourhood. The story explores loyalty, betrayal, corruption and gang life mixing crime drama with satire and dark humour. Large open world, where players can drive cars, fly aircraft, customise vehicles and CJ's appearance, develop his skills, take over gang territory and pursue many side activities.",
+    "subDetails": {
+      "Platform": "PC",
+      "Progress": "All mission completed",
+      "Rating": "8.3/10",
+      "Note": "Came home for a funeral and ended up crossing the whole state, from the streets of Los Santos to San Fierro, the desert and Las Venturas. It starts and keeps getting bigger and wilder. The side activities kept pulling me off the story. Some missions were frustrating (flight school and freefall), but the soundtrack and the freedom made up for it."
+    }
+  },
+  {
+    "name": "Grand Theft Auto: Vice City",
+    "status": "finished",
+    "hours": 7,
+    "startDate": "2026-09-26",
+    "endDate": "2026-10-07",
+    "color": "#ff2e93",
+    "description": "Grand Theft Auto: Vice City is an open world action adventure game developed by Rockstar North and published by Rockstar Games, first released in October 2002 and on PC in May 2003. Set in 1986 in a fictional city inspired by Miami, it follows Tommy Vercetti, who is fresh out of prison when a drug deal is ambushed, leaving him without the money or the goods. As Tommy hunts those responsible, he builds his own criminal empire. With its neon streets, iconic radio stations and crime film influences, the game captures the style and excess of the 1980s.",
+    ",subDetails": {
+      "Platform": "PC",
+      "Progress": "All missions completed",
+      "Rating": "7.6/10",
+      "Note": "Fresh out of prison and drug deal goes wrong on day one, getting money back and ended up taking over the whole city. In pure 80s. Half the time not even doing missions, just cruising with the radio on. The classic old nostalgic vibe. Just get over Bombs Away! & Demolition Man."
+    }
+  },
+  {
+    "name": "Grand Theft Auto III",
+    "status": "finished",
+    "hours": 8,
+    "startDate": "2026-10-05",
+    "endDate": "2026-10-13",
+    "color": "#5b7c99",
+    "description": "Grand Theft Auto III is an open world action adventure game developed by DMA Design (later Rockstar North) and published by Rockstar Games, first released in October 2001 and on PC in May 2002. Set in Liberty City, a fictional city inspired by New York, it follows Claude, a silent criminal who is betrayed and shot by his girlfriend Catalina during a bank robbery. After escaping a prison transfer, he works his way through the city's criminal underworld while seeking revenge. Its 3D open world was a major turning point for the series and influenced many games that followed.",
+    "subDetails": {
+      "Platform": "PC",
+      "Progress": "All missions completed",
+      "Rating": "7.9/10",
+      "Note": "Got double crossed and left for dead, then broke free and started from the bottom in Liberty City. Took jobs from one shady boss after another, never saying a word, just getting it done. Some missions really tested my patience, but roaming the gloomy streets and causing chaos never got old. Old school and rough around the edges and still so much fun. Finally getting to Catalina made it all worth it and plus chatterbox radio"
+    }
+  },
+  {
+    "name": "Grand Theft Auto IV",
+    "status": "finished",
+    "hours": "29 (17+5+7)",
+    "startDate": "2026-10-31",
+    "endDate": "2026-11-14",
+    "color": "#d63af9",
+    "description": "Grand Theft Auto IV is an action adventure game developed by Rockstar North and published by Rockstar Games, released on 2008. Played in third person in an open world Liberty City, inspired by New York, it follows Niko Bellic, an Eastern European war veteran who arrives chasing the American Dream promised by his cousin Roman only to be pulled into the criminal underworld while confronting his past. The game explores loyalty, revenge and disillusionment with a grounded, gritty tone.\nThe Lost and Damned, released on 17 February 2009 is the first expansion. It follows Johnny Klebitz, vice president of The Lost motorcycle club as tensions within the gang turn brotherhood into open conflict.\nbThe Ballad of Gay Tony, released on 29 October 2009 is the second expansion. It follows Luis Lopez, bodyguard and business partner of nightclub owner Tony Prince in a louder and more extravagant story of debts, clubs and over the top missions that crosses paths with Niko and Johnny.",
+    "subDetails": {
+      "Platform": "PC",
+      "Progress": "Main story both ending + The Lost and Damned + The Ballad of Gay Tony",
+      "Rating": "8.1/10",
+      "Note": "Came to Liberty City expecting the American Dream and got Roman's tiny dirty apartment instead. Niko's story felt heavier than I expected from GTA with choices. The driving felt like steering a boat at first but it slowly grew on me and Roman calling to go bowling became a side quest of its own. The Lost and Damned brought a grimy biker mood full of brotherhood and betrayal then The Ballad of Gay Tony flipped it into neon nightclubs, parachutes and pure chaos. Seeing all three stories cross paths made the city feel connected and excited."
+    }
+  },
+  {
+    "name": "Pragmata",
+    "status": "finished",
+    "hours": "17 (13+4)",
+    "startDate": "2026-11-07",
+    "endDate": "2026-11-24",
+    "color": "#38bdf8",
+    "description": "Pragmata is a science fiction action adventure game developed and published by Capcom released on 17 April 2026. Played in third person, it is set in the near future on a lunar research station controlled by a hostile AI. It follows Hugh Williams, a member of a team sent to investigate after contact with the station is lost and Diana, an android girl who saves him after he is badly injured. Together they try to escape and return to Earth. Combat has you control both at once with Diana hacking enemies to expose their weaknesses while Hugh shoots and dodges using his suit thrusters. The game explores trust, companionship and what it means to be human with Android, centred on the bond that grows between the pair.",
+    "subDetails": {
+      "Platform": "PC",
+      "Progress": "Main Story + MKII (Extension)",
+      "Rating": "8.7/10",
+      "Note": "Landed on the moon expecting a sci-fi shooter and ended up with the best little partner riding on my back. Hacking while shooting and dodging melted my brain at first but once it clicked every fight felt like a fast puzzle. The cold and empty station made the quiet moments with Diana feel even warmer. Came for the sci-fi robots and thrusters, stayed for the father and daughter bond."
+    }
+  },
+  {
+    "name": "Silent Hill 2 Remake",
+    "status": "finished",
+    "hours": "30 (17+13)",
+    "startDate": "2026-09-27",
+    "endDate": "2026-11-07",
+    "color": "#7a8b7f",
+    "description": "Silent Hill 2 is a psychological survival horror game developed by Bloober Team and published by Konami released on 8 October 2024. It is a remake of the 2001 original by Team Silent. Played in third person with an over the shoulder camera, it follows James Sunderland who travels to the foggy town of Silent Hill after receiving a letter from his wife Mary who died three years earlier. While searching for her, he meets other troubled people and faces disturbing creatures, including the infamous Pyramid Head. The game explores grief, guilt and denial favouring heavy atmosphere and psychological dread over action.",
+    "subDetails": {
+      "Platform": "PC",
+      "Progress": "Leave + In water",
+      "Rating": "9.1/10",
+      "Note": "Went looking for a dead wife's letter and got swallowed by fog, radio static and his own paranoia. Every crackle of that radio had me checking behind my back. Thought I was going to town to find a dead wife expecting some supernatural but got dread and horror and oh the grief. Everything holds its significance in the story. It's so good that I think it will leave a mark on my mind for a long time. Pyramid Head felt less like a monster and more like something James own self. The puzzles gave some breathing room but the dark corridors took it right back. Loved every boss fight even though they frustrated me into taking multiple tries. Every corner made me afraid to take a step ahead. The music and the silence did as much damage as the monsters. What started as a search for Mary slowly turned into something much heavier and the story stayed in my head long after the credits. I still love all the scenes to this day. By the end, the only downside is that it may have ruined upcoming games for me."
+    }
+  },
+  {
+    "name": "Control",
+    "status": "finished",
+    "hours": "21 (13+5+3)",
+    "startDate": "2026-11-27",
+    "endDate": "2026-12-01",
+    "color": "#e63022",
+    "description": "Control is an action-adventure game developed by Remedy Entertainment and published by 505 Games, released on 27 August 2019. Played in third person, it follows Jesse Faden who arrives at the Federal Bureau of Control, a secret U.S. government agency, while searching for her missing brother. There, a hostile force known as the Hiss has invaded the Bureau's shifting headquarters and Jesse, unexpectedly made its new Director, must use a transforming weapon and supernatural abilities to fight back while uncovering the truth about her past. The story explores power, the unknown and the strangeness hidden within ordinary things, favouring surreal, unsettling mystery over straightforward explanations.\nThe Foundation, released on 26 March 2020 is the first expansion. It takes Jesse deep beneath the headquarters to the cavernous bedrock on which it rests, where damage to a structure called the Nail threatens to tear reality apart. As she works to repair it, she follows the trail of Helen Marshall, the Bureau's Head of Operations, gains new abilities to shape the rock around her and learns more about the organisation's buried history.\nAWE, released on 27 August 2020 is the second expansion and a crossover with Alan Wake. Jesse enters the long-sealed Investigations Sector, where Dr. Emil Hartman, transformed into a monstrous creature by a dark presence, stalks the shadows. Using light to survive, she investigates events tied to the missing writer Alan Wake and the town of Bright Falls.",
+    "subDetails": {
+      "Platform": "PC",
+      "Progress": "Main story + The foundation + AWE",
+      "Rating": "8.5/10",
+      "Note": "I thought this was going to be a family search find brother, done. Instead I ended up running back and forth all over the Bureau with the Hiss everywhere. The more files and recordings I collected, the further I drifted from looking for brother and the more I wanted to know what this mystery was and what kind of place had been built around it.\nClaiming all that power was cool but facing my own self in the mirror world fascinated me even more. I liked the ritual chanting that followed me along the halls and into every corner. And Ahti, the janitor... he is everywhere?\nClaiming the Altered Items was a good part too. The Ashtray Maze was a fascinating run though I don't think it even needed the music. The place was strange enough on its own.\nThen The Foundation really dug into the mystery, while AWE brought the excitement for crossover. By the end, between all the secrets and strange corners, I'd forgotten I came here to search for brother."
+    }
+  },
+  {
+    "name": "Alan Wake 2",
+    "status": "finished",
+    "hours": "27 (23+2+2)",
+    "startDate": "2026-11-27",
+    "endDate": "2026-12-06",
+    "color": "#b23a48",
+    "description": "Alan Wake 2 is a survival horror game developed by Remedy Entertainment and published by Epic Games Publishing, released on 27 October 2023. Played in third person, it follows two characters: Saga Anderson, an FBI agent investigating ritualistic murders in the town of Bright Falls and Alan Wake, a writer who has been trapped for 13 years in a nightmarish realm called the Dark Place. As Alan tries to write his way out, his story begins to reshape reality around Saga. The game explores fiction, fear and the blurred line between the two, favouring slow building dread and surreal mystery.\nNight Springs, released on 8 June 2024 is the first expansion. It presents self contained episodes of the fictional TV show Night Springs, putting familiar faces from Remedy's worlds into strange and often playful alternate stories in 3 episodes.\nThe Lake House, released on 22 October 2024 is the second expansion. It centres on a secretive government research facility on the shore of Cauldron Lake, where something has gone terribly wrong. Agent Estevez of the Federal Bureau of Control investigates bringing the story even closer to Control.\n",
+    "subDetails": {
+      "Platform": "PC",
+      "Progress": "Main story + Night springs (3) + The lake house",
+      "Rating": "8.8/10",
+      "Note": "Started out nakes man ass POV then chasing a murder case in Bright Falls and got added supernatural in crime thriller experience then ended up not knowing what was real and what was just part of the story. Switching between Saga's case board and Alan's twisted Dark Place kept both sides fresh and that musical chapter was pure madness on my ear. Every enemy in the dark made my flashlight batteries feel precious. Night Springs was a weird, fun break specially the first one then The Lake House dragged me right back into the control. Finsihkng side doll quest was too much running and hassle."
+    }
+  },
+  {
+    "name": "Silent Hill: Townfall",
+    "status": "finished",
+    "hours": 10,
+    "startDate": "2026-09-27",
+    "endDate": "2026-09-27",
+    "color": "#5f7478",
+    "description": "Silent Hill: Townfall is a psychological survival horror game developed by Screen Burn and published by Konami and Annapurna Interactive released on 24 September 2026. It is a standalone story in the Silent Hill series set in 1996 in the fictional Scottish island town of St. Amelia. Played in first person, it follows Simon Ordell who washes up on its fogbound shore and tries to uncover what happened to the town and what connects him to it. Along the way he meets others including a nurse named Zoe Ellis. Using a pocket television called the CRTV the player tunes into signals, detects nearby threats and finds clues. The game explores guilt, trauma and buried truth favouring stealth, puzzles and atmosphere over combat.",
+    "subDetails": {
+      "Platform": "PC",
+      "Progress": "Completed",
+      "Rating": "8.5/10",
+      "Note": "Washed up in St. Amelia and the fog wasn't going to tell me. That little pocket TV became lifeline. Every burst of static made me check around. I went in expecting to fight my way through and ended up hiding, holding my breath and counting my bullets. The puzzles gave was good but not gave me experience as much as sh2. First person made it feel like there was nobody between me and the horror. The more I learned about the town, the less I wanted to know about Simon's part in it but you have to play to end. It's a quieter, colder kind of dread that's all about guilt."
+    }
+  },
+  {
+    "name": "SOMA",
+    "status": "finished",
+    "hours": 7,
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-24",
+    "color": "#1f6f78",
+    "description": "SOMA is a survival horror game developed and published by Frictional Games, released on 22 September 2015. Played in first person, it follows Simon Jarrett, who finds himself in a remote underwater research facility under mysterious circumstances. There, machines have begun to take on human traits and Simon must avoid hostile creatures while piecing together what happened. The story explores consciousness, identity and what it means to be human, favouring psychological horror over conventional scares.",
+    "subDetails": {
+      "Platform": "PC",
+      "Progress": "Completed",
+      "Rating": "8.1/10",
+      "Note": "Woke up somewhere around underwater abyss and ended up crossing the ocean void, from the rusted halls of Upsilon to the darkest depths of PATHOS-II. It starts quiet and keeps getting stranger and scarierer. The notes and recordings trying to make sense of it all. Sneaking past creatures while having distorted screen. Why?."
+    }
+  },
+  {
+    "name": "Detention",
+    "status": "finished",
+    "hours": 4,
+    "startDate": "2026-12-26",
+    "endDate": "2026-12-26",
+    "color": "#4a4a4a",
+    "description": "Detention is a 2D atmospheric horror adventure game developed and published by Red Candle Games, released January 2017. Set in 1960s Taiwan under martial law, it follows students Wei Chung-ting and Fang Ray-shin, who find themselves trapped in their eerily changed school, Greenwood High. Combining point and click puzzles with Taiwanese folklore and religious imagery, the story explores memory, guilt, betrayal and political repression during the White Terror.",
+    "subDetails": {
+      "Platform": "PC",
+      "Progress": "Bad + Good",
+      "Rating": "9.3/10",
+      "Note": "woke up to an empty school switched places. Wandering the dark halls, holding breath as spirits passed by and solving strange puzzles the whole way. Expecting ghost story slowly turned into something far beyond within me. The choices of her that leads to my end."
+    }
+  },
+  {
+    "name": "Devotion",
     "status": "playing",
-    "hours": 24,
-    "startDate": "2026-11-28",
-    "endDate": null,
-    "color": "#e5383b",
-    "description": "Exploring a ruined insect kingdom.",
+    "hours": 0,
+    "startDate": "2026-12-27",
+    "endDate": "2026-12-27",
+    "color": "#FF8A70",
+    "description": "Devotion is a first person psychological horror game developed and published by Red Candle Games released on 19 February 2019. Set in 1980s Taiwan, it follows Du Feng Yu a struggling screenwriter as he explores his family's apartment across different years while searching for his daughter Mei Shin. His wife Gong Li Fang a former singer and actress is also central to the story. Drawing on Taiwanese culture and folk belief, the game explores family, pride, faith and obsession, favouring puzzles, atmosphere and storytelling over combat.",
     "subDetails": {
       "Platform": "PC",
-      "Progress": "Add your progress",
-      "Rating": "Add your rating",
-      "Note": "Add a short note"
+      "Progress": "Completed",
+      "Rating": "8.9/10",
+      "Note": "Walked into a small family apartment thinking it would be a simple haunted house and ended up watching a family slowly fall apart. Every time the rooms changed I got more afraid of what was waiting behind the next door. The puzzles were simple but every item had its own piece of the story to tell. The horror scared me but the sadness hit much harder. Watching a father's love turn into blind faith was painful and Mei Shin stayed in my mind during whole time."
     }
   },
   {
-    "name": "Stardew Valley",
-    "status": "ongoing",
-    "hours": 61,
-    "startDate": "2026-06-14",
-    "endDate": null,
-    "color": "#1f9e89",
-    "description": "Farming and village life.",
-    "subDetails": {
-      "Platform": "PC",
-      "Progress": "Add your progress",
-      "Rating": "Add your rating",
-      "Note": "Add a short note"
-    }
-  },
-  {
-    "name": "Hades",
-    "status": "finished",
-    "hours": 48,
-    "startDate": "2026-03-01",
-    "endDate": "2026-05-22",
-    "color": "#d99a1c",
-    "description": "Escaping the underworld, run by run.",
-    "subDetails": {
-      "Platform": "PC",
-      "Progress": "Add your progress",
-      "Rating": "Add your rating",
-      "Note": "Add a short note"
-    }
-  },
-  {
-    "name": "Celeste",
-    "status": "finished",
-    "hours": 12,
-    "startDate": "2026-08-09",
-    "endDate": "2026-08-30",
-    "color": "#8a4fd8",
-    "description": "Climbing a mountain.",
-    "subDetails": {
-      "Platform": "PC",
-      "Progress": "Add your progress",
-      "Rating": "Add your rating",
-      "Note": "Add a short note"
-    }
-  },
-  {
-    "name": "Elden Ring",
+    "name": "Resident Evil 4",
     "status": "wishlist",
     "hours": 0,
-    "startDate": null,
-    "endDate": null,
-    "color": "#3b6fd8",
-    "description": "Open-world action RPG."
+    "startDate": "",
+    "endDate": "",
+    "color": "#4FC3F7",
+    "description": "Resident Evil 4 is a survival horror game developed and published by Capcom released on 24 March 2023 as a remake of the 2005 original. Played in third person, it follows Leon S. Kennedy who is sent to a remote village in Spain to rescue the US President's daughter, Ashley Graham from a sinister cult. It mixes tense action, resource management and horror.",
+    "subDetails": {
+      "Platform": "PC",
+      "Progress": "Haven't purchased",
+      "Rating": "",
+      "Note": ""
+    }
   },
   {
-    "name": "Outer Wilds",
+    "name": "Resident Evil 7: Biohazard",
     "status": "wishlist",
     "hours": 0,
-    "startDate": null,
-    "endDate": null,
-    "color": "#d8663b",
-    "description": "Space exploration mystery."
+    "startDate": "",
+    "endDate": "",
+    "color": "#9AA0A6",
+    "description": "Resident Evil 7: Biohazard is a survival horror game developed and published by Capcom released on 24 January 2017. Played in first person, it follows Ethan Winters who searches for his missing wife Mia at a rundown Louisiana plantation and is trapped by the Baker family.",
+    "subDetails": {
+      "Platform": "PC",
+      "Progress": "Haven't purchased",
+      "Rating": "",
+      "Note": ""
+    }
+  },
+  {
+    "name": "Resident Evil Village",
+    "status": "wishlist",
+    "hours": 0,
+    "startDate": "",
+    "endDate": "",
+    "color": "#0A0808",
+    "description": "Resident Evil Village is a survival horror game developed and published by Capcom released on 7 May 2021. A first person sequel to Resident Evil 7, it follows Ethan Winters as he searches for his kidnapped daughter Rose in a mysterious European village ruled by Mother Miranda and her four lords.",
+    "subDetails": {
+      "Platform": "PC",
+      "Progress": "Haven't purchased",
+      "Rating": "",
+      "Note": ""
+    }
+  },
+  {
+    "name": "The Evil Within",
+    "status": "wishlist",
+    "hours": 0,
+    "startDate": "",
+    "endDate": "",
+    "color": "#2E241F",
+    "description": "The Evil Within is a survival horror game developed by Tango Gameworks and published by Bethesda Softworks released on 14 October 2014. Played in third person, it follows detective Sebastian Castellanos who is pulled into a nightmarish shifting world while investigating a mass murder.",
+    "subDetails": {
+      "Platform": "PC",
+      "Progress": "Haven't purchased",
+      "Rating": "",
+      "Note": ""
+    }
+  },
+  {
+    "name": "The Evil Within 2",
+    "status": "wishlist",
+    "hours": 0,
+    "startDate": "",
+    "endDate": "",
+    "color": "",
+    "description": "The Evil Within 2 is a survival horror game developed by Tango Gameworks and published by Bethesda Softworks released on 13 October 2017. It follows Sebastian Castellanos as he enters the simulated town of Union to rescue his daughter Lily, mixing open exploration with stealth and combat.",
+    "subDetails": {
+      "Platform": "PC",
+      "Progress": "Haven't purchased",
+      "Rating": "",
+      "Note": ""
+    }
   }
 ]

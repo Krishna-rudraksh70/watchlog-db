@@ -5,7 +5,7 @@
     "year": "1936",
     "genre": "fiction",
     "status": "reading",
-    "chapter": 6,
+    "chapter": 24,
     "total": 36,
     "note": "a powerful portrait of rural life, debt and dignity.",
     "color": "#8FB9C8"
@@ -68,7 +68,9 @@
     "author": "Alyson Leigh Rosenfeld",
     "year": "2024",
     "genre": "poetry",
-    "status": "soon",
+    "status": "reading",
+    "chapter": 17,
+    "total": 19,
     "note": "raw and intimate pieces on hunger, longing and emotional survival.",
     "color": "#eb8055"
   },

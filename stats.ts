@@ -5,13 +5,13 @@ const movies = {
 };
 
 const shows = {
-  watched: 997,
+  watched: 998,
 };
 
 const episodes = {
-  plays:   59736+9,
-  watched: 59736+9,
-  minutes: 1502455+473,
+  plays:   59754+9,
+  watched: 59754+9,
+  minutes: 1502925+473,
 };
 
 const totalMinutes = movies.minutes + episodes.minutes;
