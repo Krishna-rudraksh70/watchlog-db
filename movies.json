@@ -1,203 +1,203 @@
 [
   {
-    "title": "Hunter x Hunter: Phantom Rouge",
+    "title": "Ghosts: The Possession of Button House",
+    "have": true,
+    "watched": true,
+    "year": "2026",
+    "director": "Simon Hynd",
+    "note": "button house, do not press"
+  },
+  {
+    "title": "The Vile",
+    "have": true,
+    "watched": true,
+    "year": "2025",
+    "director": "Majid al-Ansari",
+    "note": "review in title"
+  },
+  {
+    "title": "Motel Acacia",
+    "have": true,
+    "watched": true,
+    "year": "2020",
+    "director": "Bradley Liew",
+    "note": "no late checkout"
+  },
+  {
+    "title": "Autumn Blood",
     "have": true,
     "watched": true,
     "year": "2013",
-    "director": "Yuzo Sato",
-    "note": "Kurapika-focused prequel"
+    "director": "Markus Blunder",
+    "note": "neither autumn nor bloodless, discuss"
   },
   {
-    "title": "Clown",
+    "title": "New Life",
     "have": true,
     "watched": true,
-    "year": "2014",
-    "director": "Jon Watts",
-    "note": "cursed clown suit"
+    "year": "2023",
+    "director": "John Rosman",
+    "note": "same old life"
   },
   {
-    "title": "Parasomnia",
-    "have": true,
-    "watched": true,
-    "year": "2025",
-    "director": "James Ross II",
-    "note": "sleep-disorder nightmares."
-  },
-  {
-    "title": "Polong",
-    "have": true,
-    "watched": true,
-    "year": "2026",
-    "director": "Zulkarnain Azhar",
-    "note": "polong spirit folklore."
-  },
-  {
-    "title": "Saccharine",
-    "have": true,
-    "watched": true,
-    "year": "2026",
-    "director": "Natalie Erika James",
-    "note": "good one"
-  },
-  {
-    "title": "Portal to Hell",
+    "title": "Death of a Unicorn",
     "have": true,
     "watched": true,
     "year": "2025",
-    "director": "Woody Bess",
-    "note": "its more of abstract"
+    "director": "Alex Scharfman",
+    "note": "horn to be wild"
   },
   {
-    "title": "Ghost in the Cell",
-    "have": true,
-    "watched": true,
-    "year": "2026",
-    "director": "Joko Anwar",
-    "note": "horror-comedy"
-  },
-  {
-    "title": "Pewaris Susuk",
-    "have": true,
-    "watched": true,
-    "year": "2026",
-    "director": "Faizal Nadxaman",
-    "note": "charm needles"
-  },
-  {
-    "title": "The Convenience Store",
-    "have": true,
-    "watched": true,
-    "year": "2026",
-    "director": "Jirô Nagae",
-    "note": "deliverable"
-  },
-  {
-    "title": "Thine Ears Shall Bleed",
+    "title": "MadS",
     "have": true,
     "watched": true,
     "year": "2024",
-    "director": "Ben Bigelow",
-    "note": "ahhh man"
+    "director": "David Moreau",
+    "note": "caps lock on the S was the scariest part"
   },
   {
-    "title": "The Whisper Man",
+    "title": "You Can't Leave",
     "have": true,
     "watched": true,
     "year": "2026",
-    "director": "James Ashcroft",
-    "note": "adaptation"
+    "director": "Scott Windhauser",
+    "note": "we left"
   },
   {
-    "title": "Secret of Kalinga",
+    "title": "Something in the Water",
     "have": true,
     "watched": true,
-    "year": "2026",
-    "director": "Saneesh Unnikrishnan",
-    "note": "whatever"
+    "year": "2024",
+    "director": "Hayley Easton Street",
+    "note": "should've stayed on the towel"
   },
   {
-    "title": "Aroopi",
-    "have": true,
-    "watched": true,
-    "year": "2026",
-    "director": "Abhilash Warrier",
-    "note": "no need"
-  },
-  {
-    "title": "Danur: The Last Chapter",
-    "have": true,
-    "watched": true,
-    "year": "2026",
-    "director": "Awi Suryadi",
-    "note": "last chapter"
-  },
-  {
-    "title": "The Hanged Woman",
-    "have": true,
-    "watched": true,
-    "year": "2026",
-    "director": "Miguel Ángel Lamata",
-    "note": "..."
-  },
-  {
-    "title": "Crawlers",
-    "have": true,
-    "watched": true,
-    "year": "2026",
-    "director": "Ángel Gómez Hernández",
-    "note": "timepass"
-  },
-  {
-    "title": "A Story of Derry",
-    "have": true,
-    "watched": true,
-    "year": "2026",
-    "director": "Tazbah Chavez",
-    "note": "side quest"
-  },
-  {
-    "title": "Hope",
-    "have": true,
-    "watched": true,
-    "year": "2026",
-    "director": "Na Hong-jin",
-    "note": "it's just middle part"
-  },
-  {
-    "title": "Bad Johnson",
+    "title": "Wyrmwood: Road of the Dead",
     "have": true,
     "watched": true,
     "year": "2014",
-    "director": "Huck Botko",
-    "note": "passing time"
+    "director": "Kiah Roache-Turner",
+    "note": "worm wood not included"
   },
   {
-    "title": "Coyote vs. Acme",
+    "title": "Red Snow",
     "have": true,
     "watched": true,
     "year": "2026",
-    "director": "Dave Green",
-    "note": "okay"
+    "director": "Ilja Rautsi",
+    "note": "do not eat"
   },
   {
-    "title": "Role Models",
+    "title": "Legion",
     "have": true,
     "watched": true,
-    "year": "2008",
-    "director": "David Wain",
-    "note": "nostalgia"
+    "year": "2010",
+    "director": "Scott Stewart",
+    "note": "legion of us regret this"
   },
   {
-    "title": "One Piece Heroines",
+    "title": "Proxies",
     "have": true,
     "watched": true,
     "year": "2026",
-    "director": "Haruka Kamatani",
-    "note": "unneeded"
+    "director": "Oriol Paulo",
+    "note": "sent someone to watch it for me"
   },
   {
-    "title": "Wall to Wall",
+    "title": "The Tag-Along: Devil Fish",
+    "have": true,
+    "watched": true,
+    "year": "2018",
+    "director": "David Chuang",
+    "note": "catch and do not release"
+  },
+  {
+    "title": "The Tag-Along 2",
+    "have": true,
+    "watched": true,
+    "year": "2017",
+    "director": "Cheng Wei-hao",
+    "note": "tag, you're still it"
+  },
+  {
+    "title": "The Tag-Along",
+    "have": true,
+    "watched": true,
+    "year": "2015",
+    "director": "Cheng Wei-hao",
+    "note": "original tag, no returns"
+  },
+  {
+    "title": "Cry Havoc",
+    "have": true,
+    "watched": true,
+    "year": "2020",
+    "director": "Rene Perez",
+    "note": "havoc was cried"
+  },
+  {
+    "title": "Grin",
+    "have": true,
+    "watched": true,
+    "year": "2026",
+    "director": "Lawrence Fowler",
+    "note": "did not"
+  },
+  {
+    "title": "Avengers: Doomsday",
+    "have": true,
+    "watched": true,
+    "year": "2026",
+    "director": "Joe Russo",
+    "note": "doomsday was the runtime"
+  },
+  {
+    "title": "You Can See Everything",
+    "have": true,
+    "watched": true,
+    "year": "2026",
+    "director": "Nathan Fielder",
+    "note": "saw enough"
+  },
+  {
+    "title": "Breeder",
+    "have": true,
+    "watched": true,
+    "year": "2026",
+    "director": "Alex Goyette",
+    "note": "not asking follow-up questions"
+  },
+  {
+    "title": "Korean Haunted Hospital",
+    "have": true,
+    "watched": true,
+    "year": "2026",
+    "director": "Anggy Umbara",
+    "note": "bad yelp review"
+  },
+  {
+    "title": "Hillwalkers",
+    "have": true,
+    "watched": true,
+    "year": "2022",
+    "director": "Tom Cosgrove",
+    "note": "hills: walked"
+  },
+  {
+    "title": "The Colors Within",
+    "have": true,
+    "watched": true,
+    "year": "2024",
+    "director": "Naoko Yamada",
+    "note": "colours stayed outside"
+  },
+  {
+    "title": "The Holy Boy",
     "have": true,
     "watched": true,
     "year": "2025",
-    "director": "Kim Tae-joon",
-    "note": "Real state spiral"
-  },
-  {
-    "title": "Assi",
-    "have": true,
-    "watched": true,
-    "year": "2026",
-    "director": "Anubhav Sinha",
-    "note": "moral test"
-  },
-  {
-    "title": "A Most Violent Year",
-    "have": true,
-    "watched": false,
-    "year": "2014",
-    "director": "J.C. Chandor",
-    "note": "didn't justify title"
+    "director": "Paolo Strippoli",
+    "note": "holy runtime, boy"
   },
   {
     "title": "Drawing Closer",

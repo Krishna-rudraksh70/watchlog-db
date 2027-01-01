@@ -1,5 +1,465 @@
 [
   {
+    "id": 1000010270452,
+    "watched_at": "2027-01-01T04:46:00.000Z",
+    "action": "checkin",
+    "type": "movie",
+    "movie": {
+      "ids": {
+        "imdb": "tt40311603",
+        "plex": {
+          "guid": "69a2da045b9211d55431385f",
+          "slug": "ghosts-the-possession-of-button-house-2026"
+        },
+        "slug": "ghosts-the-possession-of-button-house-2026",
+        "tmdb": 1643567,
+        "trakt": 1359768
+      },
+      "year": 2026,
+      "title": "Ghosts: The Possession of Button House"
+    }
+  },
+  {
+    "id": 1000010146342,
+    "watched_at": "2026-12-31T18:13:00.000Z",
+    "action": "checkin",
+    "type": "movie",
+    "movie": {
+      "ids": {
+        "imdb": "tt37371373",
+        "plex": {
+          "guid": "685842435930e3c579eed066",
+          "slug": null
+        },
+        "slug": "the-vile-2025",
+        "tmdb": 1500908,
+        "trakt": 1230979
+      },
+      "year": 2025,
+      "title": "The Vile"
+    }
+  },
+  {
+    "id": 1000010137459,
+    "watched_at": "2026-12-31T16:11:00.000Z",
+    "action": "watch",
+    "type": "movie",
+    "movie": {
+      "ids": {
+        "imdb": "tt9461104",
+        "plex": {
+          "guid": "5e161a814f2292003e90b00b",
+          "slug": "motel-acacia"
+        },
+        "slug": "motel-acacia-2020",
+        "tmdb": 625234,
+        "trakt": 475633
+      },
+      "year": 2020,
+      "title": "Motel Acacia"
+    }
+  },
+  {
+    "id": 1000010135368,
+    "watched_at": "2026-12-31T10:31:00.000Z",
+    "action": "watch",
+    "type": "movie",
+    "movie": {
+      "ids": {
+        "imdb": "tt2085752",
+        "plex": {
+          "guid": "5d9f395a6fc551001ef84ebc",
+          "slug": "autumn-blood"
+        },
+        "slug": "autumn-blood-2013",
+        "tmdb": 237614,
+        "trakt": 145120
+      },
+      "year": 2013,
+      "title": "Autumn Blood"
+    }
+  },
+  {
+    "id": 1000010134349,
+    "watched_at": "2026-12-31T05:01:00.000Z",
+    "action": "watch",
+    "type": "movie",
+    "movie": {
+      "ids": {
+        "imdb": "tt18973958",
+        "plex": {
+          "guid": "623ee1d7aa4794dda9d7af34",
+          "slug": "new-life-2024"
+        },
+        "slug": "new-life-2023",
+        "tmdb": 1148027,
+        "trakt": 924778
+      },
+      "year": 2023,
+      "title": "New Life"
+    }
+  },
+  {
+    "id": 1000009900227,
+    "watched_at": "2026-12-30T18:09:00.000Z",
+    "action": "watch",
+    "type": "movie",
+    "movie": {
+      "ids": {
+        "imdb": "tt28443655",
+        "plex": {
+          "guid": "64bd4e369d8f14501bae46db",
+          "slug": "death-of-a-unicorn-2025"
+        },
+        "slug": "death-of-a-unicorn-2025",
+        "tmdb": 1153714,
+        "trakt": 929147
+      },
+      "year": 2025,
+      "title": "Death of a Unicorn"
+    }
+  },
+  {
+    "id": 1000009895815,
+    "watched_at": "2026-12-30T14:42:00.000Z",
+    "action": "watch",
+    "type": "movie",
+    "movie": {
+      "ids": {
+        "imdb": "tt28821371",
+        "plex": {
+          "guid": "64f5c28cdf045ce23049d8f5",
+          "slug": "mads"
+        },
+        "slug": "mads-2024",
+        "tmdb": 1262983,
+        "trakt": 1024859
+      },
+      "year": 2024,
+      "title": "MadS"
+    }
+  },
+  {
+    "id": 1000009894085,
+    "watched_at": "2026-12-30T11:33:00.000Z",
+    "action": "watch",
+    "type": "movie",
+    "movie": {
+      "ids": {
+        "imdb": "tt42192423",
+        "plex": {
+          "guid": "69f4194d40761db102696ecc",
+          "slug": null
+        },
+        "slug": "you-can-t-leave-2026",
+        "tmdb": 1760638,
+        "trakt": 1397228
+      },
+      "year": 2026,
+      "title": "You Can't Leave"
+    }
+  },
+  {
+    "id": 1000009900168,
+    "watched_at": "2026-12-30T08:29:00.000Z",
+    "action": "watch",
+    "type": "movie",
+    "movie": {
+      "ids": {
+        "imdb": "tt22863968",
+        "plex": {
+          "guid": "6352e878d6be1842ead9bbbe",
+          "slug": "something-in-the-water-2024"
+        },
+        "slug": "something-in-the-water-2024",
+        "tmdb": 804616,
+        "trakt": 639230
+      },
+      "year": 2024,
+      "title": "Something in the Water"
+    }
+  },
+  {
+    "id": 1000009893731,
+    "watched_at": "2026-12-30T05:25:00.000Z",
+    "action": "watch",
+    "type": "movie",
+    "movie": {
+      "ids": {
+        "imdb": "tt2535470",
+        "plex": {
+          "guid": "5d776b1c594b2b001e6cfb5a",
+          "slug": "wyrmwood-road-of-the-dead"
+        },
+        "slug": "wyrmwood-road-of-the-dead-2014",
+        "tmdb": 290999,
+        "trakt": 187875
+      },
+      "year": 2014,
+      "title": "Wyrmwood: Road of the Dead"
+    }
+  },
+  {
+    "id": 144350438469384,
+    "watched_at": "2026-12-29T17:12:00.000Z",
+    "action": "watch",
+    "type": "episode",
+    "episode": {
+      "ids": {
+        "imdb": "tt1920479",
+        "plex": {
+          "guid": "5d9c0d7702391c001f5b8994"
+        },
+        "tmdb": 728730,
+        "tvdb": 332656,
+        "trakt": 1059110
+      },
+      "title": "Black Allegory ~ All That I Love Vanishes",
+      "number": 13,
+      "season": 1,
+      "runtime": 25,
+      "trakt_name": "Black Allegory ~ All That I Love Vanishes"
+    },
+    "show": {
+      "ids": {
+        "imdb": "tt0996277",
+        "plex": {
+          "guid": "5d9c080b2df347001e3a95ac",
+          "slug": null
+        },
+        "slug": "the-skull-man",
+        "tmdb": 29663,
+        "tvdb": 80386,
+        "trakt": 63715
+      },
+      "year": 2007,
+      "title": "The Skull Man",
+      "aired_episodes": 13,
+      "episode_run_time": [
+        25
+      ],
+      "genres": [
+        "drama",
+        "Animation",
+        "mystery"
+      ],
+      "status": "ended",
+      "origin_country": [
+        "Japan"
+      ]
+    }
+  },
+  {
+    "id": 1000009581533,
+    "watched_at": "2026-12-29T16:42:00.000Z",
+    "action": "checkin",
+    "type": "movie",
+    "movie": {
+      "ids": {
+        "imdb": "tt36119435",
+        "plex": {
+          "guid": "67fa9b0df681ba06a9441c44",
+          "slug": null
+        },
+        "slug": "red-snow-2026",
+        "tmdb": 1015887,
+        "trakt": 1375185
+      },
+      "year": 2026,
+      "title": "Red Snow"
+    }
+  },
+  {
+    "id": 1000009581257,
+    "watched_at": "2026-12-29T15:07:00.000Z",
+    "action": "watch",
+    "type": "movie",
+    "movie": {
+      "ids": {
+        "imdb": "tt1038686",
+        "plex": {
+          "guid": "5d77684ae870fd001f19dbaa",
+          "slug": "legion"
+        },
+        "slug": "legion-2010",
+        "tmdb": 22894,
+        "trakt": 13896
+      },
+      "year": 2010,
+      "title": "Legion"
+    }
+  },
+  {
+    "id": 1000009596369,
+    "watched_at": "2026-12-29T11:16:00.000Z",
+    "action": "watch",
+    "type": "movie",
+    "movie": {
+      "ids": {
+        "imdb": "tt38973703",
+        "plex": {
+          "guid": "69295e2c5511cc377b2f89d4",
+          "slug": "en-nombre-de-otro"
+        },
+        "slug": "proxies-2026",
+        "tmdb": 1623160,
+        "trakt": 1408593
+      },
+      "year": 2026,
+      "title": "Proxies"
+    }
+  },
+  {
+    "id": 1000009513041,
+    "watched_at": "2026-12-29T07:25:00.000Z",
+    "action": "watch",
+    "type": "movie",
+    "movie": {
+      "ids": {
+        "imdb": "tt9283056",
+        "plex": {
+          "guid": "5d7770a5fb0d55001f5f58b4",
+          "slug": "the-tag-along-devil-fish"
+        },
+        "slug": "the-tag-along-devil-fish-2018",
+        "tmdb": 565428,
+        "trakt": 415295
+      },
+      "year": 2018,
+      "title": "The Tag-Along: Devil Fish"
+    }
+  },
+  {
+    "id": 1000009513000,
+    "watched_at": "2026-12-29T05:30:00.000Z",
+    "action": "watch",
+    "type": "movie",
+    "movie": {
+      "ids": {
+        "imdb": "tt6295898",
+        "plex": {
+          "guid": "5d776d63594b2b001e7082a0",
+          "slug": "the-tag-along-2"
+        },
+        "slug": "the-tag-along-2-2017",
+        "tmdb": 472746,
+        "trakt": 320453
+      },
+      "year": 2017,
+      "title": "The Tag-Along 2"
+    }
+  },
+  {
+    "id": 144348827854957,
+    "watched_at": "2026-12-28T13:01:00.000Z",
+    "action": "watch",
+    "type": "episode",
+    "episode": {
+      "ids": {
+        "imdb": null,
+        "plex": {
+          "guid": "5d9c0d7702391c001f5b8981"
+        },
+        "tmdb": 728729,
+        "tvdb": 332655,
+        "trakt": 1059098
+      },
+      "title": "Holy Night of Blood",
+      "number": 12,
+      "season": 1,
+      "runtime": 25,
+      "trakt_name": "Holy Night of Blood"
+    },
+    "show": {
+      "ids": {
+        "imdb": "tt0996277",
+        "plex": {
+          "guid": "5d9c080b2df347001e3a95ac",
+          "slug": null
+        },
+        "slug": "the-skull-man",
+        "tmdb": 29663,
+        "tvdb": 80386,
+        "trakt": 63715
+      },
+      "year": 2007,
+      "title": "The Skull Man",
+      "aired_episodes": 13,
+      "episode_run_time": [
+        25
+      ],
+      "genres": [
+        "drama",
+        "Animation",
+        "mystery"
+      ],
+      "status": "ended",
+      "origin_country": [
+        "Japan"
+      ]
+    }
+  },
+  {
+    "id": 1000009222420,
+    "watched_at": "2026-12-28T07:15:00.000Z",
+    "action": "watch",
+    "type": "movie",
+    "movie": {
+      "ids": {
+        "imdb": "tt5078188",
+        "plex": {
+          "guid": "5d776c07fb0d55001f57a7fe",
+          "slug": "the-tag-along"
+        },
+        "slug": "the-tag-along-2015",
+        "tmdb": 375170,
+        "trakt": 231903
+      },
+      "year": 2015,
+      "title": "The Tag-Along"
+    }
+  },
+  {
+    "id": 1000009222464,
+    "watched_at": "2026-12-28T05:30:00.000Z",
+    "action": "watch",
+    "type": "movie",
+    "movie": {
+      "ids": {
+        "imdb": "tt12158538",
+        "plex": {
+          "guid": "5eb160f2f400b3004422a1be",
+          "slug": "cry-havoc-2020"
+        },
+        "slug": "cry-havoc-2020",
+        "tmdb": 648168,
+        "trakt": 484702
+      },
+      "year": 2020,
+      "title": "Cry Havoc"
+    }
+  },
+  {
+    "id": 1000009006567,
+    "watched_at": "2026-12-27T16:48:00.000Z",
+    "action": "watch",
+    "type": "movie",
+    "movie": {
+      "ids": {
+        "imdb": "tt37599451",
+        "plex": {
+          "guid": "688d7419990fcd38f4b34cf0",
+          "slug": null
+        },
+        "slug": "grin-2026",
+        "tmdb": 1711808,
+        "trakt": 1385206
+      },
+      "year": 2026,
+      "title": "Grin"
+    }
+  },
+  {
     "id": 230758201139293,
     "watched_at": "2026-12-27T02:37:00.000Z",
     "action": "watch",
@@ -3917,7 +4377,7 @@
         "trakt": 20339
       },
       "year": 2005,
-      "title": "SPEED GRAPHER",
+      "title": "Speed Grapher",
       "aired_episodes": 24,
       "episode_run_time": [
         23
@@ -5020,7 +5480,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -5068,7 +5528,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -5116,7 +5576,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -5164,7 +5624,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -5212,7 +5672,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -19523,7 +19983,7 @@
         "tvdb": 11987287,
         "trakt": 14372351
       },
-      "title": "EP8 ft. MC Stan, Tanmay Bhat, Madhur Virli, Arpit Bala",
+      "title": "Episode 8 : Ft. MC Stan, Tanmay Bhat, Madhur Virli, Arpit Bala",
       "number": 8,
       "season": 2,
       "runtime": 50,
@@ -20495,7 +20955,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt54157772",
         "plex": {
           "guid": "6ace27a81756ab2016280841"
         },
@@ -27665,7 +28125,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -27713,7 +28173,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -27761,7 +28221,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -28563,7 +29023,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -32504,7 +32964,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt48835482",
         "plex": {
           "guid": "6a5631dfeb7d990f8f2fff08"
         },
@@ -48821,7 +49281,7 @@
         "tvdb": 11987285,
         "trakt": 14372350
       },
-      "title": "EP7 ft. Nawazuddin Siddiqui, Bhuvan Bam, Mukesh Chhabra, Kaustubh Agarwal",
+      "title": "Episode 7 : Ft. Nawazuddin Siddiqui, Bhuvan Bam, Mukesh Chhabra, Kaustubh Agarwal",
       "number": 7,
       "season": 2,
       "runtime": 53,
@@ -52036,7 +52496,7 @@
         "tvdb": 11953841,
         "trakt": 14372349
       },
-      "title": "EP6 ft. Rakhi Sawant, Ashneer Grover, Kushagra Srivastava, Balaji Ghai",
+      "title": "Episode 6 : Ft. Rakhi Sawant, Ashneer Grover & Kushagra Srivastava",
       "number": 6,
       "season": 2,
       "runtime": 52,
@@ -53739,7 +54199,7 @@
         "tvdb": 454066,
         "trakt": 14282516
       },
-      "title": "EP5 ft. Orry, Archana Puran Singh, Sharon Verma, Nishant Suri",
+      "title": "Episode 5 : Ft. Orry, Archana Puran Singh, Sharon Verma & Nishant Suri",
       "number": 5,
       "season": 2,
       "runtime": 54,
@@ -56130,7 +56590,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt39755448",
         "plex": {
           "guid": "6a6a2bd6619ada6e45faa1fc"
         },
@@ -57661,7 +58121,7 @@
         "tvdb": 11887195,
         "trakt": 14282515
       },
-      "title": "EP4 ft. Karan Aujla, Tanmay Bhat, Gurleen Pannu, Rahul Dua",
+      "title": "Episode 4 : Ft. Karan Aujla, Tanmay Bhat, Rahul Dua & Gurleen Pannu",
       "number": 4,
       "season": 2,
       "runtime": 54,
@@ -60554,7 +61014,7 @@
         "tvdb": 11887181,
         "trakt": 14278433
       },
-      "title": "EP3 ft. Raghu Ram, Vishal Dadlani, Tanmay Bhat, Yashraj",
+      "title": "Episode 3 : Ft. Vishal Dadlani, Raghu Ram, Tanmay Bhat & Yashraj",
       "number": 3,
       "season": 2,
       "runtime": 60,
@@ -71693,7 +72153,7 @@
         "tvdb": 11861774,
         "trakt": 14278423
       },
-      "title": "EP2 ft. Harssh Limbachiya, Kiku Sharda, Chandan Prabhakar",
+      "title": "Episode 2 : Ft. Chandan Prabhakar, Kiku Sharda & Harssh Limbachiyaa",
       "number": 2,
       "season": 2,
       "runtime": 61,
@@ -84404,7 +84864,7 @@
         "tvdb": 11853414,
         "trakt": 14258675
       },
-      "title": "EP1 ft. Alia Bhatt, Sharvari, Ashish Solanki",
+      "title": "Episode 1 : Ft. Alia Bhatt, Sharvari Wagh & Aashish Solanki",
       "number": 1,
       "season": 2,
       "runtime": 60,
@@ -85563,7 +86023,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6545100",
         "plex": {
           "guid": "67e5ee07e284cd4387864a29"
         },
@@ -85613,7 +86073,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6545098",
         "plex": {
           "guid": "67e5ee06e284cd4387864a24"
         },
@@ -85663,7 +86123,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6545096",
         "plex": {
           "guid": "67e5ee06e284cd4387864a1e"
         },
@@ -85713,7 +86173,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6545094",
         "plex": {
           "guid": "67e5ee06e284cd4387864a19"
         },
@@ -85763,7 +86223,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6545092",
         "plex": {
           "guid": "67e5ee06e284cd4387864a13"
         },
@@ -85813,7 +86273,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6545090",
         "plex": {
           "guid": "67e5ee06e284cd4387864a0e"
         },
@@ -85863,7 +86323,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6545088",
         "plex": {
           "guid": "67e5ee05e284cd4387864a08"
         },
@@ -85913,7 +86373,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6545086",
         "plex": {
           "guid": "67e5ee05e284cd4387864a03"
         },
@@ -85963,7 +86423,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6545084",
         "plex": {
           "guid": "67e5ee05e284cd43878649fe"
         },
@@ -86013,7 +86473,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6545082",
         "plex": {
           "guid": "67e5ee05e284cd43878649f8"
         },
@@ -86063,7 +86523,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6545080",
         "plex": {
           "guid": "67e5ee04e284cd43878649f3"
         },
@@ -86113,7 +86573,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6545078",
         "plex": {
           "guid": "67e5ee04e284cd43878649ed"
         },
@@ -86214,7 +86674,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6545074",
         "plex": {
           "guid": "67e5ee03e284cd43878649e7"
         },
@@ -89531,7 +89991,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -101602,7 +102062,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt39311986",
         "plex": {
           "guid": "69610c696b1c29e3bc19eeac"
         },
@@ -103543,7 +104003,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -112835,7 +113295,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -121113,7 +121573,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -129312,7 +129772,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -135108,7 +135568,7 @@
       "ids": {
         "imdb": null,
         "plex": {
-          "guid": null
+          "guid": "5e833813422dc00043f2609e"
         },
         "tmdb": 2710303,
         "tvdb": 7627083,
@@ -135159,7 +135619,7 @@
       "ids": {
         "imdb": null,
         "plex": {
-          "guid": null
+          "guid": "5e833813422dc00043f260a6"
         },
         "tmdb": 2710302,
         "tvdb": 7627077,
@@ -135210,7 +135670,7 @@
       "ids": {
         "imdb": null,
         "plex": {
-          "guid": null
+          "guid": "5e833813422dc00043f260a2"
         },
         "tmdb": 2710300,
         "tvdb": 7627072,
@@ -135312,7 +135772,7 @@
       "ids": {
         "imdb": null,
         "plex": {
-          "guid": null
+          "guid": "5e833813422dc00043f2609c"
         },
         "tmdb": 2710299,
         "tvdb": 7627053,
@@ -135389,7 +135849,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -142964,7 +143424,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -149793,7 +150253,7 @@
           "guid": null
         },
         "tmdb": 6680659,
-        "tvdb": null,
+        "tvdb": 5252083,
         "trakt": 13714578
       },
       "title": "Episode 79",
@@ -149848,7 +150308,7 @@
           "guid": null
         },
         "tmdb": 6680613,
-        "tvdb": null,
+        "tvdb": 5252085,
         "trakt": 13714563
       },
       "title": "Episode 81",
@@ -149903,7 +150363,7 @@
           "guid": null
         },
         "tmdb": 6680530,
-        "tvdb": null,
+        "tvdb": 5252087,
         "trakt": 13714517
       },
       "title": "Episode 83",
@@ -150013,7 +150473,7 @@
           "guid": null
         },
         "tmdb": 6680351,
-        "tvdb": null,
+        "tvdb": 5252086,
         "trakt": 13714470
       },
       "title": "Episode 82",
@@ -150068,7 +150528,7 @@
           "guid": null
         },
         "tmdb": 6680331,
-        "tvdb": null,
+        "tvdb": 5252084,
         "trakt": 13714469
       },
       "title": "Episode 80",
@@ -150123,7 +150583,7 @@
           "guid": null
         },
         "tmdb": 6680327,
-        "tvdb": null,
+        "tvdb": 11485053,
         "trakt": 13714466
       },
       "title": "Episode 84",
@@ -150233,7 +150693,7 @@
           "guid": null
         },
         "tmdb": 6680260,
-        "tvdb": null,
+        "tvdb": 5252081,
         "trakt": 13714440
       },
       "title": "Episode 77",
@@ -150343,7 +150803,7 @@
           "guid": null
         },
         "tmdb": 2216963,
-        "tvdb": null,
+        "tvdb": 5252082,
         "trakt": 13713827
       },
       "title": "Episode 78",
@@ -158734,7 +159194,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -165088,7 +165548,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -171429,7 +171889,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -173120,7 +173580,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -180002,7 +180462,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -193217,7 +193677,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -197198,7 +197658,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -197246,7 +197706,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -197294,7 +197754,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -197342,7 +197802,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -197390,7 +197850,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -197738,7 +198198,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -197786,7 +198246,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -197834,7 +198294,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -197882,7 +198342,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -197930,7 +198390,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -197978,7 +198438,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -198026,7 +198486,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -200529,7 +200989,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -210067,7 +210527,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -210115,7 +210575,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -210163,7 +210623,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -210211,7 +210671,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -210259,7 +210719,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -211002,7 +211462,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -215675,7 +216135,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -215723,7 +216183,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -215771,7 +216231,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -215819,7 +216279,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -215867,7 +216327,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -217275,7 +217735,7 @@
         "tvdb": 10422277,
         "trakt": 11689785
       },
-      "title": "Great Thanksgiving - The Path to Understand People's Hearts",
+      "title": "Fan Appreciation Event - The Path to Understand People's Hearts",
       "number": 14,
       "season": 0,
       "runtime": 25,
@@ -228653,7 +229113,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt1167188",
         "plex": {
           "guid": "5d9c1379705e7a001e76bb42"
         },
@@ -229997,7 +230457,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt1030213",
         "plex": {
           "guid": "5fc6b798dd4c93002da5fb83"
         },
@@ -244733,7 +245193,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt0879627",
         "plex": {
           "guid": "5d9c137a02391c001f6029e1"
         },
@@ -246797,7 +247257,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt0874129",
         "plex": {
           "guid": "5d9c137a3c3f87001f3cc34f"
         },
@@ -247037,7 +247497,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt0874125",
         "plex": {
           "guid": "5d9c137a3c3f87001f3cc35e"
         },
@@ -248525,7 +248985,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt0873173",
         "plex": {
           "guid": "5d9c137a02391c001f602962"
         },
@@ -248621,7 +249081,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt0868417",
         "plex": {
           "guid": "61a3e8c740b1cd566a3ba825"
         },
@@ -248909,7 +249369,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt0868419",
         "plex": {
           "guid": "5fc6c5247c6557002edaab47"
         },
@@ -249197,7 +249657,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt0868420",
         "plex": {
           "guid": "5d9c137a705e7a001e76bc34"
         },
@@ -254979,7 +255439,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -257746,7 +258206,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -260018,7 +260478,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -261677,7 +262137,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt14152994",
         "plex": {
           "guid": "60805312264a4100354b764c"
         },
@@ -263138,7 +263598,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -266158,7 +266618,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -269456,7 +269916,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -270531,7 +270991,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -272576,7 +273036,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -274490,7 +274950,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -275821,7 +276281,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -279967,7 +280427,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -285892,7 +286352,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -286265,7 +286725,7 @@
       },
       "year": 2022,
       "title": "Aoashi",
-      "aired_episodes": 36,
+      "aired_episodes": 37,
       "episode_run_time": [
         24
       ],
@@ -290732,7 +291192,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -292266,7 +292726,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -294683,7 +295143,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -309981,7 +310441,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt5942244",
         "plex": {
           "guid": "5d9c0e212192ba001f34a7db"
         },
@@ -310030,7 +310490,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt5942242",
         "plex": {
           "guid": "5d9c0e212192ba001f34a7d8"
         },
@@ -313105,7 +313565,7 @@
         "tvdb": null,
         "trakt": 13526358
       },
-      "title": "Deleted Scenes (Play All)",
+      "title": "Deleted Scenes s01 e07 e09",
       "number": 22,
       "season": 0,
       "runtime": 11,
@@ -313252,7 +313712,7 @@
         "tvdb": null,
         "trakt": 13526326
       },
-      "title": "Deleted Scenes (Play All)",
+      "title": "Deleted Scenes s01 e02 e04",
       "number": 19,
       "season": 0,
       "runtime": 2,
@@ -325662,7 +326122,7 @@
       },
       "year": 2016,
       "title": "Signal",
-      "aired_episodes": 23,
+      "aired_episodes": 24,
       "episode_run_time": [
         70
       ],
@@ -379028,7 +379488,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6330024",
         "plex": {
           "guid": "5d9c0dbc2192ba001f344d66"
         },
@@ -382457,7 +382917,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6318408",
         "plex": {
           "guid": "5d9c0dbc08fddd001f2dadb2"
         },
@@ -429779,7 +430239,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -458566,7 +459026,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt5869196",
         "plex": {
           "guid": "5d9c0e212df347001e3e838c"
         },
@@ -459795,7 +460255,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -460795,7 +461255,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt16021836",
         "plex": {
           "guid": "617957692e7086bb02d18cf4"
         },
@@ -460846,7 +461306,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt16021530",
         "plex": {
           "guid": "617957692e7086bb02d18cf5"
         },
@@ -461079,7 +461539,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt16021690",
         "plex": {
           "guid": "617957692e7086bb02d18cf6"
         },
@@ -461181,7 +461641,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt16021648",
         "plex": {
           "guid": "617957692e7086bb02d18cf8"
         },
@@ -463161,7 +463621,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt16021644",
         "plex": {
           "guid": "617957692e7086bb02d18cf9"
         },
@@ -463212,7 +463672,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt16021314",
         "plex": {
           "guid": "617957692e7086bb02d18cfa"
         },
@@ -463263,7 +463723,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt15879360",
         "plex": {
           "guid": "617957692e7086bb02d18cfb"
         },
@@ -483585,7 +484045,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt27760062",
         "plex": {
           "guid": "647a44b7ddcaced52cceb2b0"
         },
@@ -483634,7 +484094,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt27760059",
         "plex": {
           "guid": "647a44b7ddcaced52cceb2b1"
         },
@@ -483683,7 +484143,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt27760056",
         "plex": {
           "guid": "647a44b7ddcaced52cceb2b2"
         },
@@ -483732,7 +484192,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt27760052",
         "plex": {
           "guid": "647a44b7ddcaced52cceb2b3"
         },
@@ -483781,7 +484241,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt27760047",
         "plex": {
           "guid": "647a44b7ddcaced52cceb2b4"
         },
@@ -483830,7 +484290,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt27759624",
         "plex": {
           "guid": "647a44b7ddcaced52cceb2b5"
         },
@@ -483879,7 +484339,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt27759506",
         "plex": {
           "guid": "647a44b7ddcaced52cceb2b6"
         },
@@ -483928,7 +484388,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt27759502",
         "plex": {
           "guid": "64751ef6f99d478d6fef7de5"
         },
@@ -523200,7 +523660,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt22795514",
         "plex": {
           "guid": "5d9c12fe7d06d9001fffa13e"
         },
@@ -526848,7 +527308,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt22475608",
         "plex": {
           "guid": "65930469e6e300fb7aa5bae8"
         },
@@ -526944,7 +527404,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt22475574",
         "plex": {
           "guid": "65930469e6e300fb7aa5baec"
         },
@@ -526992,7 +527452,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt22475566",
         "plex": {
           "guid": "65930469e6e300fb7aa5baee"
         },
@@ -527040,7 +527500,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt2180667",
         "plex": {
           "guid": "5d9c12fe08fddd001f31cda5"
         },
@@ -527088,7 +527548,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt22464946",
         "plex": {
           "guid": "5d9c12fe705e7a001e765dee"
         },
@@ -527328,7 +527788,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt22457374",
         "plex": {
           "guid": "5d9c12fe705e7a001e765de5"
         },
@@ -527520,7 +527980,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt22442034",
         "plex": {
           "guid": "6593046be6e300fb7aa5bb04"
         },
@@ -527904,7 +528364,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt3109824",
         "plex": {
           "guid": "6593046ce6e300fb7aa5bb14"
         },
@@ -536170,7 +536630,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt46024257",
         "plex": {
           "guid": "5d9c0c3602391c001f5ad302"
         },
@@ -536219,7 +536679,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt2580320",
         "plex": {
           "guid": "603413f43d6ba6002cc29749"
         },
@@ -536268,7 +536728,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt46024255",
         "plex": {
           "guid": "690e7b38ecc4d6e8588cd721"
         },
@@ -536317,7 +536777,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt46024254",
         "plex": {
           "guid": "5d9c0c3602391c001f5ad30c"
         },
@@ -536366,7 +536826,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt46024252",
         "plex": {
           "guid": "5d9c0c3602391c001f5ad305"
         },
@@ -536415,7 +536875,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt2569896",
         "plex": {
           "guid": "5d9c0c3602391c001f5ad313"
         },
@@ -590549,7 +591009,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8542146",
         "plex": {
           "guid": "606f01b689b0ad002df853e2"
         },
@@ -590745,7 +591205,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8470666",
         "plex": {
           "guid": "606f01b689b0ad002df853de"
         },
@@ -590990,7 +591450,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8377878",
         "plex": {
           "guid": "606f01b689b0ad002df853d9"
         },
@@ -591186,7 +591646,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8321852",
         "plex": {
           "guid": "606f01b689b0ad002df853d5"
         },
@@ -591823,7 +592283,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8431598",
         "plex": {
           "guid": "606f01b689b0ad002df853c8"
         },
@@ -592313,7 +592773,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8431560",
         "plex": {
           "guid": "606f01b589b0ad002df853be"
         },
@@ -592362,7 +592822,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8431554",
         "plex": {
           "guid": "606f01b589b0ad002df853bd"
         },
@@ -592411,7 +592871,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8431550",
         "plex": {
           "guid": "606f01b589b0ad002df853bc"
         },
@@ -592558,7 +593018,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8431542",
         "plex": {
           "guid": "606f01b589b0ad002df853b9"
         },
@@ -593440,7 +593900,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8297776",
         "plex": {
           "guid": "69611db36b1c29e3bc1aa3ea"
         },
@@ -593489,7 +593949,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8297772",
         "plex": {
           "guid": "69611db36b1c29e3bc1aa3f6"
         },
@@ -593587,7 +594047,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8297764",
         "plex": {
           "guid": "69611db36b1c29e3bc1aa40e"
         },
@@ -593636,7 +594096,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8297762",
         "plex": {
           "guid": "606f01b589b0ad002df853a1"
         },
@@ -593685,7 +594145,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8297754",
         "plex": {
           "guid": "606f01b589b0ad002df853a0"
         },
@@ -593734,7 +594194,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8297752",
         "plex": {
           "guid": "606f01b589b0ad002df8539f"
         },
@@ -593930,7 +594390,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8297738",
         "plex": {
           "guid": "606f01b589b0ad002df853a9"
         },
@@ -594077,7 +594537,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8297712",
         "plex": {
           "guid": "606f01b589b0ad002df853a5"
         },
@@ -594126,7 +594586,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8297710",
         "plex": {
           "guid": "606f01b589b0ad002df853a4"
         },
@@ -594322,7 +594782,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8297686",
         "plex": {
           "guid": "606f01b489b0ad002df8539a"
         },
@@ -594665,7 +595125,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8297644",
         "plex": {
           "guid": "606f01b489b0ad002df8538c"
         },
@@ -594812,7 +595272,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8273102",
         "plex": {
           "guid": "606f01b489b0ad002df85389"
         },
@@ -594910,7 +595370,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8273098",
         "plex": {
           "guid": "606f01b489b0ad002df85387"
         },
@@ -595057,7 +595517,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8273092",
         "plex": {
           "guid": "606f01b489b0ad002df85384"
         },
@@ -595106,7 +595566,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8273090",
         "plex": {
           "guid": "606f01b489b0ad002df85383"
         },
@@ -595302,7 +595762,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8273080",
         "plex": {
           "guid": "606f01b389b0ad002df8537f"
         },
@@ -595351,7 +595811,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8268742",
         "plex": {
           "guid": "606f01b389b0ad002df8537e"
         },
@@ -595498,7 +595958,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8268734",
         "plex": {
           "guid": "606f01b389b0ad002df8537b"
         },
@@ -595645,7 +596105,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8268724",
         "plex": {
           "guid": "606f01b389b0ad002df85378"
         },
@@ -595890,7 +596350,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt7032896",
         "plex": {
           "guid": "606f01b389b0ad002df85373"
         },
@@ -595988,7 +596448,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt7028608",
         "plex": {
           "guid": "606f01b389b0ad002df85371"
         },
@@ -596184,7 +596644,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt7028584",
         "plex": {
           "guid": "606f01b389b0ad002df8536d"
         },
@@ -596282,7 +596742,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt7028562",
         "plex": {
           "guid": "606f01b389b0ad002df8536b"
         },
@@ -596380,7 +596840,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt7021548",
         "plex": {
           "guid": "606f01b389b0ad002df85369"
         },
@@ -596429,7 +596889,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt7021544",
         "plex": {
           "guid": "606f01b389b0ad002df85368"
         },
@@ -596576,7 +597036,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt7002324",
         "plex": {
           "guid": "606f01b289b0ad002df85365"
         },
@@ -596723,7 +597183,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt7002314",
         "plex": {
           "guid": "606f01b289b0ad002df85362"
         },
@@ -596968,7 +597428,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt7000270",
         "plex": {
           "guid": "606f01b289b0ad002df8535d"
         },
@@ -597556,7 +598016,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6244680",
         "plex": {
           "guid": "606f01b289b0ad002df85351"
         },
@@ -597752,7 +598212,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6223028",
         "plex": {
           "guid": "606f01b289b0ad002df8534d"
         },
@@ -611902,7 +612362,7 @@
           "guid": "6048ef9866e93d002d3b790a"
         },
         "tmdb": 6773518,
-        "tvdb": null,
+        "tvdb": 5633213,
         "trakt": 12812036
       },
       "title": "Episode 36",
@@ -615630,7 +616090,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt15789028",
         "plex": {
           "guid": "617957692e7086bb02d18cfe"
         },
@@ -615681,7 +616141,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt15789026",
         "plex": {
           "guid": "617957692e7086bb02d18cff"
         },
@@ -615732,7 +616192,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt15789024",
         "plex": {
           "guid": "617957692e7086bb02d18d00"
         },
@@ -618992,7 +619452,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt15789020",
         "plex": {
           "guid": "6179576a2e7086bb02d18d01"
         },
@@ -619941,7 +620401,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt15789016",
         "plex": {
           "guid": "6179576a2e7086bb02d18d02"
         },
@@ -658967,7 +659427,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt12003550",
         "plex": {
           "guid": "606eea47fd5297002c101ce1"
         },
@@ -659018,7 +659478,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt12003548",
         "plex": {
           "guid": "5e8338c25a11f70042d5c319"
         },
@@ -659120,7 +659580,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt12003540",
         "plex": {
           "guid": "5e8338c25a11f70042d5c317"
         },
@@ -659171,7 +659631,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt12003536",
         "plex": {
           "guid": "5e7e3dfd23418d00423a642f"
         },
@@ -659273,7 +659733,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt12003524",
         "plex": {
           "guid": "5e7e3dfc23418d00423a6425"
         },
@@ -659375,7 +659835,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt12003518",
         "plex": {
           "guid": "5e7e3dfc23418d00423a6423"
         },
@@ -659426,7 +659886,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt12003516",
         "plex": {
           "guid": "5e7e3dfc23418d00423a6421"
         },
@@ -659477,7 +659937,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt12003514",
         "plex": {
           "guid": "5e7e3dfc23418d00423a6429"
         },
@@ -659528,7 +659988,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt12003512",
         "plex": {
           "guid": "606eea47fd5297002c101cd3"
         },
@@ -659579,7 +660039,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt12003508",
         "plex": {
           "guid": "5e768a15f676410040c87d85"
         },
@@ -659630,7 +660090,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt12003502",
         "plex": {
           "guid": "5e768a15f676410040c87d87"
         },
@@ -659681,7 +660141,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt12003500",
         "plex": {
           "guid": "5e5855a66e8468003f34786f"
         },
@@ -660219,7 +660679,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -669653,7 +670113,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt9015272",
         "plex": {
           "guid": "5d9c0b943c3f87001f36ffb5"
         },
@@ -669704,7 +670164,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt9015270",
         "plex": {
           "guid": "5d9c0b94e264b7001fc617f4"
         },
@@ -669755,7 +670215,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt9015266",
         "plex": {
           "guid": "633f0d21569aac9831a7ca97"
         },
@@ -669806,7 +670266,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt9015264",
         "plex": {
           "guid": "5d9c0b944eefaa001f5fadac"
         },
@@ -669857,7 +670317,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt9015262",
         "plex": {
           "guid": "5d9c0b944eefaa001f5fadb4"
         },
@@ -670010,7 +670470,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt9015256",
         "plex": {
           "guid": "5d9c0b944eefaa001f5fadc8"
         },
@@ -670112,7 +670572,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8367212",
         "plex": {
           "guid": "5d9c0b944eefaa001f5fadc4"
         },
@@ -670163,7 +670623,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt9015234",
         "plex": {
           "guid": "5d9c0b943c3f87001f36ffc1"
         },
@@ -670214,7 +670674,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt9015232",
         "plex": {
           "guid": "5d9c0b944eefaa001f5fadc0"
         },
@@ -670367,7 +670827,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt9015224",
         "plex": {
           "guid": "5d9c0b9408fddd001f2c1e37"
         },
@@ -670520,7 +670980,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8355516",
         "plex": {
           "guid": "5d9c0b9408fddd001f2c1e4f"
         },
@@ -670571,7 +671031,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt9015214",
         "plex": {
           "guid": "5d9c0b9408fddd001f2c1e4b"
         },
@@ -670775,7 +671235,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt9015202",
         "plex": {
           "guid": "5d9c0b9408fddd001f2c1e47"
         },
@@ -670877,7 +671337,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8977116",
         "plex": {
           "guid": "5d9c0b942df347001e3cf9b4"
         },
@@ -670979,7 +671439,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8977108",
         "plex": {
           "guid": "5d9c0b942df347001e3cf9a0"
         },
@@ -671030,7 +671490,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8977106",
         "plex": {
           "guid": "5d9c0b942df347001e3cf9a4"
         },
@@ -671081,7 +671541,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8977104",
         "plex": {
           "guid": "5d9c0b944eefaa001f5fadbc"
         },
@@ -671132,7 +671592,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8359436",
         "plex": {
           "guid": "5d9c0b942df347001e3cf9a8"
         },
@@ -671183,7 +671643,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8977088",
         "plex": {
           "guid": "5d9c0b942df347001e3cf9b0"
         },
@@ -671234,7 +671694,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8977086",
         "plex": {
           "guid": "5d9c0b942df347001e3cf9bc"
         },
@@ -671285,7 +671745,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8977084",
         "plex": {
           "guid": "5d9c0b942df347001e3cf9c0"
         },
@@ -671336,7 +671796,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8977082",
         "plex": {
           "guid": "5d9c0b942df347001e3cf9ac"
         },
@@ -671387,7 +671847,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8977078",
         "plex": {
           "guid": "5d9c0b942df347001e3cf99c"
         },
@@ -671489,7 +671949,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8977072",
         "plex": {
           "guid": "5d9c0b94705e7a001e705a8c"
         },
@@ -671591,7 +672051,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8355476",
         "plex": {
           "guid": "5d9c0b94705e7a001e705a94"
         },
@@ -671642,7 +672102,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8977016",
         "plex": {
           "guid": "5d9c0b94705e7a001e705a90"
         },
@@ -671693,7 +672153,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8977014",
         "plex": {
           "guid": "5d9c0b94705e7a001e705a88"
         },
@@ -671744,7 +672204,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8977012",
         "plex": {
           "guid": "5d9c0b94705e7a001e705a80"
         },
@@ -671795,7 +672255,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8977008",
         "plex": {
           "guid": "5d9c0b94705e7a001e705a78"
         },
@@ -671846,7 +672306,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8977006",
         "plex": {
           "guid": "5d9c0b94705e7a001e705a98"
         },
@@ -671897,7 +672357,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8977004",
         "plex": {
           "guid": "5d9c0b94705e7a001e705a9c"
         },
@@ -671948,7 +672408,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8977002",
         "plex": {
           "guid": "5d9c0b947d06d9001ffdf324"
         },
@@ -672101,7 +672561,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8969748",
         "plex": {
           "guid": "5d9c0b94ba6eb9001fbc348c"
         },
@@ -672152,7 +672612,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8976988",
         "plex": {
           "guid": "5d9c0b94ba6eb9001fbc3490"
         },
@@ -672203,7 +672663,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8976986",
         "plex": {
           "guid": "5d9c0b94ba6eb9001fbc349f"
         },
@@ -672254,7 +672714,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8976984",
         "plex": {
           "guid": "5d9c0b94ba6eb9001fbc3484"
         },
@@ -672305,7 +672765,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8976980",
         "plex": {
           "guid": "5d9c0b94ba6eb9001fbc3480"
         },
@@ -672407,7 +672867,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8976976",
         "plex": {
           "guid": "633f0d1c569aac9831a7ca6c"
         },
@@ -672560,7 +673020,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt8355472",
         "plex": {
           "guid": "5d9c0b94ffd9ef001e9b28f9"
         },
@@ -672713,7 +673173,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt4048758",
         "plex": {
           "guid": "5d9c0b94ffd9ef001e9b28e5"
         },
@@ -678948,7 +679408,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -687042,7 +687502,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -687097,7 +687557,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -711464,7 +711924,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10211856",
         "plex": {
           "guid": "606f024299d08f002c2ce181"
         },
@@ -711513,7 +711973,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10211854",
         "plex": {
           "guid": "606f024299d08f002c2ce17f"
         },
@@ -711562,7 +712022,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10211850",
         "plex": {
           "guid": "606f024299d08f002c2ce17d"
         },
@@ -711611,7 +712071,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10211848",
         "plex": {
           "guid": "606f024299d08f002c2ce17b"
         },
@@ -711660,7 +712120,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10211846",
         "plex": {
           "guid": "606f024299d08f002c2ce179"
         },
@@ -711709,7 +712169,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205508",
         "plex": {
           "guid": "606f024299d08f002c2ce177"
         },
@@ -711758,7 +712218,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205506",
         "plex": {
           "guid": "606f024299d08f002c2ce175"
         },
@@ -711807,7 +712267,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205484",
         "plex": {
           "guid": "606f024299d08f002c2ce173"
         },
@@ -711856,7 +712316,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205476",
         "plex": {
           "guid": "606f024299d08f002c2ce171"
         },
@@ -711905,7 +712365,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205474",
         "plex": {
           "guid": "606f024299d08f002c2ce16f"
         },
@@ -711954,7 +712414,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205470",
         "plex": {
           "guid": "606f024199d08f002c2ce16d"
         },
@@ -712003,7 +712463,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205466",
         "plex": {
           "guid": "606f024199d08f002c2ce16b"
         },
@@ -712052,7 +712512,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205462",
         "plex": {
           "guid": "606f024199d08f002c2ce169"
         },
@@ -712101,7 +712561,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192456",
         "plex": {
           "guid": "606f024199d08f002c2ce167"
         },
@@ -712150,7 +712610,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10211934",
         "plex": {
           "guid": "606f024199d08f002c2ce165"
         },
@@ -712199,7 +712659,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10211932",
         "plex": {
           "guid": "606f024199d08f002c2ce163"
         },
@@ -712248,7 +712708,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10211930",
         "plex": {
           "guid": "606f024199d08f002c2ce161"
         },
@@ -712297,7 +712757,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10211926",
         "plex": {
           "guid": "606f024199d08f002c2ce15f"
         },
@@ -712346,7 +712806,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10211928",
         "plex": {
           "guid": "606f024199d08f002c2ce15d"
         },
@@ -712395,7 +712855,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10211924",
         "plex": {
           "guid": "606f024199d08f002c2ce15b"
         },
@@ -712444,7 +712904,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10211922",
         "plex": {
           "guid": "606f024099d08f002c2ce159"
         },
@@ -712493,7 +712953,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10211920",
         "plex": {
           "guid": "606f024099d08f002c2ce157"
         },
@@ -712542,7 +713002,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10211918",
         "plex": {
           "guid": "606f024099d08f002c2ce155"
         },
@@ -712591,7 +713051,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10211916",
         "plex": {
           "guid": "606f024099d08f002c2ce153"
         },
@@ -712640,7 +713100,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10211914",
         "plex": {
           "guid": "606f024099d08f002c2ce151"
         },
@@ -712689,7 +713149,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10211912",
         "plex": {
           "guid": "606f024099d08f002c2ce14f"
         },
@@ -712738,7 +713198,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10211908",
         "plex": {
           "guid": "606f024099d08f002c2ce14d"
         },
@@ -712787,7 +713247,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10211904",
         "plex": {
           "guid": "606f024099d08f002c2ce14b"
         },
@@ -712836,7 +713296,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10211906",
         "plex": {
           "guid": "606f023f99d08f002c2ce149"
         },
@@ -712885,7 +713345,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205432",
         "plex": {
           "guid": "606f023f99d08f002c2ce147"
         },
@@ -712934,7 +713394,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205428",
         "plex": {
           "guid": "606f023f99d08f002c2ce145"
         },
@@ -712983,7 +713443,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205430",
         "plex": {
           "guid": "606f023e99d08f002c2ce143"
         },
@@ -713032,7 +713492,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205424",
         "plex": {
           "guid": "606f023e99d08f002c2ce141"
         },
@@ -713081,7 +713541,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205418",
         "plex": {
           "guid": "606f023e99d08f002c2ce13f"
         },
@@ -713130,7 +713590,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205420",
         "plex": {
           "guid": "606f023e99d08f002c2ce13d"
         },
@@ -713179,7 +713639,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205414",
         "plex": {
           "guid": "606f023e99d08f002c2ce13b"
         },
@@ -713228,7 +713688,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205416",
         "plex": {
           "guid": "606f023e99d08f002c2ce139"
         },
@@ -713277,7 +713737,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205412",
         "plex": {
           "guid": "606f023e99d08f002c2ce137"
         },
@@ -713326,7 +713786,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205410",
         "plex": {
           "guid": "606f023e99d08f002c2ce135"
         },
@@ -713375,7 +713835,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202064",
         "plex": {
           "guid": "606f023d99d08f002c2ce133"
         },
@@ -713424,7 +713884,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202062",
         "plex": {
           "guid": "606f023d99d08f002c2ce131"
         },
@@ -713473,7 +713933,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202060",
         "plex": {
           "guid": "606f023d99d08f002c2ce12f"
         },
@@ -713522,7 +713982,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202058",
         "plex": {
           "guid": "606f023d99d08f002c2ce12d"
         },
@@ -713571,7 +714031,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202056",
         "plex": {
           "guid": "606f023c99d08f002c2ce12b"
         },
@@ -713620,7 +714080,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202052",
         "plex": {
           "guid": "606f023c99d08f002c2ce129"
         },
@@ -713669,7 +714129,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202054",
         "plex": {
           "guid": "606f023c99d08f002c2ce127"
         },
@@ -713718,7 +714178,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202050",
         "plex": {
           "guid": "606f023c99d08f002c2ce125"
         },
@@ -713767,7 +714227,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202048",
         "plex": {
           "guid": "606f023c99d08f002c2ce123"
         },
@@ -713816,7 +714276,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202044",
         "plex": {
           "guid": "606f023c99d08f002c2ce121"
         },
@@ -713865,7 +714325,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202042",
         "plex": {
           "guid": "606f023c99d08f002c2ce11f"
         },
@@ -713914,7 +714374,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202040",
         "plex": {
           "guid": "606f023c99d08f002c2ce11d"
         },
@@ -713963,7 +714423,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202038",
         "plex": {
           "guid": "606f023b99d08f002c2ce11b"
         },
@@ -714012,7 +714472,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202036",
         "plex": {
           "guid": "606f023b99d08f002c2ce119"
         },
@@ -714061,7 +714521,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202034",
         "plex": {
           "guid": "606f023b99d08f002c2ce117"
         },
@@ -714110,7 +714570,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202032",
         "plex": {
           "guid": "606f023b99d08f002c2ce115"
         },
@@ -714159,7 +714619,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202030",
         "plex": {
           "guid": "606f023b99d08f002c2ce113"
         },
@@ -714208,7 +714668,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202028",
         "plex": {
           "guid": "606f023b99d08f002c2ce111"
         },
@@ -714257,7 +714717,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202026",
         "plex": {
           "guid": "606f023b99d08f002c2ce10f"
         },
@@ -714306,7 +714766,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202022",
         "plex": {
           "guid": "606f023b99d08f002c2ce10d"
         },
@@ -714355,7 +714815,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192450",
         "plex": {
           "guid": "606f023b99d08f002c2ce10b"
         },
@@ -714404,7 +714864,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205458",
         "plex": {
           "guid": "606f023b99d08f002c2ce109"
         },
@@ -714453,7 +714913,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205454",
         "plex": {
           "guid": "606f023b99d08f002c2ce107"
         },
@@ -714502,7 +714962,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205456",
         "plex": {
           "guid": "606f023a99d08f002c2ce105"
         },
@@ -714551,7 +715011,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205450",
         "plex": {
           "guid": "606f023a99d08f002c2ce103"
         },
@@ -714600,7 +715060,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt5180312",
         "plex": {
           "guid": "606f023a99d08f002c2ce101"
         },
@@ -714649,7 +715109,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205448",
         "plex": {
           "guid": "606f023a99d08f002c2ce0ff"
         },
@@ -714698,7 +715158,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205444",
         "plex": {
           "guid": "606f023a99d08f002c2ce0fd"
         },
@@ -714747,7 +715207,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205446",
         "plex": {
           "guid": "606f023a99d08f002c2ce0fb"
         },
@@ -714796,7 +715256,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205438",
         "plex": {
           "guid": "606f023a99d08f002c2ce0f9"
         },
@@ -714845,7 +715305,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205442",
         "plex": {
           "guid": "606f023a99d08f002c2ce0f7"
         },
@@ -714894,7 +715354,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205436",
         "plex": {
           "guid": "606f023a99d08f002c2ce0f5"
         },
@@ -714943,7 +715403,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205434",
         "plex": {
           "guid": "606f023a99d08f002c2ce0f3"
         },
@@ -714992,7 +715452,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202020",
         "plex": {
           "guid": "606f023999d08f002c2ce0f1"
         },
@@ -715041,7 +715501,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202018",
         "plex": {
           "guid": "606f023999d08f002c2ce0ef"
         },
@@ -715090,7 +715550,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202016",
         "plex": {
           "guid": "606f023999d08f002c2ce0ed"
         },
@@ -715139,7 +715599,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202014",
         "plex": {
           "guid": "606f023999d08f002c2ce0eb"
         },
@@ -715188,7 +715648,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202012",
         "plex": {
           "guid": "606f023999d08f002c2ce0e9"
         },
@@ -715237,7 +715697,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202010",
         "plex": {
           "guid": "606f023999d08f002c2ce0e7"
         },
@@ -715286,7 +715746,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202006",
         "plex": {
           "guid": "606f023999d08f002c2ce0e5"
         },
@@ -715335,7 +715795,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202008",
         "plex": {
           "guid": "606f023999d08f002c2ce0e3"
         },
@@ -715384,7 +715844,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202004",
         "plex": {
           "guid": "606f023999d08f002c2ce0e1"
         },
@@ -715433,7 +715893,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202000",
         "plex": {
           "guid": "606f023999d08f002c2ce0df"
         },
@@ -715482,7 +715942,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10202002",
         "plex": {
           "guid": "606f023899d08f002c2ce0dd"
         },
@@ -715531,7 +715991,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10201998",
         "plex": {
           "guid": "606f023899d08f002c2ce0db"
         },
@@ -715580,7 +716040,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10201994",
         "plex": {
           "guid": "606f023899d08f002c2ce0d9"
         },
@@ -715629,7 +716089,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10201992",
         "plex": {
           "guid": "606f023899d08f002c2ce0d7"
         },
@@ -715678,7 +716138,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10201988",
         "plex": {
           "guid": "606f023899d08f002c2ce0d5"
         },
@@ -715727,7 +716187,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10201990",
         "plex": {
           "guid": "606f023899d08f002c2ce0d3"
         },
@@ -715776,7 +716236,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10201984",
         "plex": {
           "guid": "606f023899d08f002c2ce0d1"
         },
@@ -715825,7 +716285,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10201978",
         "plex": {
           "guid": "606f023899d08f002c2ce0cf"
         },
@@ -715874,7 +716334,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10201976",
         "plex": {
           "guid": "606f023799d08f002c2ce0cd"
         },
@@ -715923,7 +716383,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10201974",
         "plex": {
           "guid": "606f023799d08f002c2ce0cb"
         },
@@ -715972,7 +716432,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193880",
         "plex": {
           "guid": "606f023799d08f002c2ce0c9"
         },
@@ -716021,7 +716481,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193876",
         "plex": {
           "guid": "606f023799d08f002c2ce0c7"
         },
@@ -716070,7 +716530,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193874",
         "plex": {
           "guid": "606f023799d08f002c2ce0c5"
         },
@@ -716119,7 +716579,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193872",
         "plex": {
           "guid": "606f023799d08f002c2ce0c3"
         },
@@ -716168,7 +716628,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193868",
         "plex": {
           "guid": "606f023799d08f002c2ce0c1"
         },
@@ -716217,7 +716677,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193866",
         "plex": {
           "guid": "606f023799d08f002c2ce0be"
         },
@@ -716266,7 +716726,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193864",
         "plex": {
           "guid": "606f023699d08f002c2ce0b5"
         },
@@ -716315,7 +716775,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193862",
         "plex": {
           "guid": "606f023699d08f002c2ce0b3"
         },
@@ -716364,7 +716824,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193860",
         "plex": {
           "guid": "606f023699d08f002c2ce0b1"
         },
@@ -716413,7 +716873,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193858",
         "plex": {
           "guid": "606f023699d08f002c2ce0af"
         },
@@ -716462,7 +716922,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193856",
         "plex": {
           "guid": "606f023699d08f002c2ce0ad"
         },
@@ -716511,7 +716971,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193854",
         "plex": {
           "guid": "606f023699d08f002c2ce0ab"
         },
@@ -716560,7 +717020,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193852",
         "plex": {
           "guid": "606f023699d08f002c2ce0a9"
         },
@@ -716609,7 +717069,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193850",
         "plex": {
           "guid": "606f023699d08f002c2ce0a7"
         },
@@ -716658,7 +717118,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193848",
         "plex": {
           "guid": "606f023699d08f002c2ce0a5"
         },
@@ -716707,7 +717167,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193842",
         "plex": {
           "guid": "606f023699d08f002c2ce0a3"
         },
@@ -716756,7 +717216,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193840",
         "plex": {
           "guid": "606f023599d08f002c2ce0a1"
         },
@@ -716805,7 +717265,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193838",
         "plex": {
           "guid": "606f023599d08f002c2ce09f"
         },
@@ -716854,7 +717314,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193836",
         "plex": {
           "guid": "606f023599d08f002c2ce09d"
         },
@@ -716903,7 +717363,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205520",
         "plex": {
           "guid": "606f023599d08f002c2ce09b"
         },
@@ -716952,7 +717412,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205518",
         "plex": {
           "guid": "606f023599d08f002c2ce099"
         },
@@ -717001,7 +717461,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205512",
         "plex": {
           "guid": "606f023599d08f002c2ce097"
         },
@@ -717050,7 +717510,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205502",
         "plex": {
           "guid": "606f023599d08f002c2ce095"
         },
@@ -717099,7 +717559,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205504",
         "plex": {
           "guid": "606f023599d08f002c2ce093"
         },
@@ -717148,7 +717608,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205498",
         "plex": {
           "guid": "606f023599d08f002c2ce091"
         },
@@ -717197,7 +717657,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205492",
         "plex": {
           "guid": "606f023599d08f002c2ce08f"
         },
@@ -717246,7 +717706,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205494",
         "plex": {
           "guid": "606f023599d08f002c2ce08d"
         },
@@ -717295,7 +717755,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205490",
         "plex": {
           "guid": "606f023499d08f002c2ce08b"
         },
@@ -717344,7 +717804,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205486",
         "plex": {
           "guid": "606f023499d08f002c2ce089"
         },
@@ -717393,7 +717853,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205480",
         "plex": {
           "guid": "606f023499d08f002c2ce087"
         },
@@ -717442,7 +717902,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10205478",
         "plex": {
           "guid": "606f023499d08f002c2ce085"
         },
@@ -717491,7 +717951,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192446",
         "plex": {
           "guid": "606f024599d08f002c2ce1ad"
         },
@@ -717540,7 +718000,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193832",
         "plex": {
           "guid": "606f023499d08f002c2ce081"
         },
@@ -717589,7 +718049,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193834",
         "plex": {
           "guid": "606f023499d08f002c2ce07f"
         },
@@ -717638,7 +718098,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193830",
         "plex": {
           "guid": "606f023499d08f002c2ce07e"
         },
@@ -717687,7 +718147,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193828",
         "plex": {
           "guid": "606f023499d08f002c2ce07d"
         },
@@ -717736,7 +718196,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193826",
         "plex": {
           "guid": "606f023499d08f002c2ce07c"
         },
@@ -717785,7 +718245,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193824",
         "plex": {
           "guid": "606f023499d08f002c2ce07b"
         },
@@ -717834,7 +718294,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193820",
         "plex": {
           "guid": "606f023499d08f002c2ce07a"
         },
@@ -717883,7 +718343,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193818",
         "plex": {
           "guid": "606f023499d08f002c2ce079"
         },
@@ -717932,7 +718392,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193816",
         "plex": {
           "guid": "606f023499d08f002c2ce078"
         },
@@ -717981,7 +718441,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193814",
         "plex": {
           "guid": "606f023499d08f002c2ce077"
         },
@@ -718030,7 +718490,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193812",
         "plex": {
           "guid": "606f023499d08f002c2ce076"
         },
@@ -718079,7 +718539,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193810",
         "plex": {
           "guid": "606f023499d08f002c2ce075"
         },
@@ -718128,7 +718588,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193808",
         "plex": {
           "guid": "606f023499d08f002c2ce074"
         },
@@ -718177,7 +718637,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193806",
         "plex": {
           "guid": "606f023399d08f002c2ce073"
         },
@@ -718226,7 +718686,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193804",
         "plex": {
           "guid": "606f023399d08f002c2ce072"
         },
@@ -718275,7 +718735,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193802",
         "plex": {
           "guid": "606f023399d08f002c2ce071"
         },
@@ -718324,7 +718784,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193800",
         "plex": {
           "guid": "606f023399d08f002c2ce070"
         },
@@ -718373,7 +718833,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193798",
         "plex": {
           "guid": "606f023399d08f002c2ce06f"
         },
@@ -718422,7 +718882,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193794",
         "plex": {
           "guid": "606f023399d08f002c2ce06e"
         },
@@ -718471,7 +718931,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193796",
         "plex": {
           "guid": "606f023399d08f002c2ce06d"
         },
@@ -718520,7 +718980,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193790",
         "plex": {
           "guid": "606f023399d08f002c2ce06c"
         },
@@ -718569,7 +719029,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193788",
         "plex": {
           "guid": "606f023399d08f002c2ce06b"
         },
@@ -718618,7 +719078,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193786",
         "plex": {
           "guid": "606f023399d08f002c2ce06a"
         },
@@ -718667,7 +719127,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193784",
         "plex": {
           "guid": "606f023399d08f002c2ce069"
         },
@@ -718716,7 +719176,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193782",
         "plex": {
           "guid": "606f023399d08f002c2ce068"
         },
@@ -718765,7 +719225,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10193780",
         "plex": {
           "guid": "606f023399d08f002c2ce067"
         },
@@ -718814,7 +719274,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192442",
         "plex": {
           "guid": "606f023399d08f002c2ce066"
         },
@@ -718863,7 +719323,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192440",
         "plex": {
           "guid": "606f023399d08f002c2ce065"
         },
@@ -718912,7 +719372,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192436",
         "plex": {
           "guid": "606f023399d08f002c2ce064"
         },
@@ -718961,7 +719421,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192432",
         "plex": {
           "guid": "606f023399d08f002c2ce063"
         },
@@ -719010,7 +719470,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192434",
         "plex": {
           "guid": "606f023399d08f002c2ce062"
         },
@@ -719059,7 +719519,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192428",
         "plex": {
           "guid": "606f023399d08f002c2ce061"
         },
@@ -719108,7 +719568,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192430",
         "plex": {
           "guid": "606f023399d08f002c2ce060"
         },
@@ -719157,7 +719617,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192426",
         "plex": {
           "guid": "606f023399d08f002c2ce05f"
         },
@@ -719206,7 +719666,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192422",
         "plex": {
           "guid": "606f023399d08f002c2ce05e"
         },
@@ -719255,7 +719715,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192424",
         "plex": {
           "guid": "606f023399d08f002c2ce05d"
         },
@@ -719304,7 +719764,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192418",
         "plex": {
           "guid": "606f023399d08f002c2ce05c"
         },
@@ -719353,7 +719813,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192416",
         "plex": {
           "guid": "606f023399d08f002c2ce05b"
         },
@@ -719402,7 +719862,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192414",
         "plex": {
           "guid": "606f023399d08f002c2ce05a"
         },
@@ -719451,7 +719911,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192412",
         "plex": {
           "guid": "606f023399d08f002c2ce059"
         },
@@ -719500,7 +719960,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192408",
         "plex": {
           "guid": "606f023399d08f002c2ce058"
         },
@@ -719549,7 +720009,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192404",
         "plex": {
           "guid": "673fa59017dba6ee8ae61ae6"
         },
@@ -719598,7 +720058,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192402",
         "plex": {
           "guid": "67e75e8c45f1d3e73af4336b"
         },
@@ -719647,7 +720107,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192400",
         "plex": {
           "guid": "673fa59017dba6ee8ae61ad2"
         },
@@ -719696,7 +720156,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt10192382",
         "plex": {
           "guid": "67e75e8b45f1d3e73af43355"
         },
@@ -861276,7 +861736,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6429216",
         "plex": {
           "guid": null
         },
@@ -861327,7 +861787,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6426602",
         "plex": {
           "guid": null
         },
@@ -861378,7 +861838,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6423844",
         "plex": {
           "guid": null
         },
@@ -861429,7 +861889,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6420812",
         "plex": {
           "guid": null
         },
@@ -861480,7 +861940,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6420806",
         "plex": {
           "guid": null
         },
@@ -861531,7 +861991,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6420800",
         "plex": {
           "guid": null
         },
@@ -861582,7 +862042,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6409136",
         "plex": {
           "guid": null
         },
@@ -861633,7 +862093,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6409134",
         "plex": {
           "guid": null
         },
@@ -861684,7 +862144,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6385634",
         "plex": {
           "guid": null
         },
@@ -861735,7 +862195,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6374682",
         "plex": {
           "guid": null
         },
@@ -861786,7 +862246,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6360924",
         "plex": {
           "guid": null
         },
@@ -861837,7 +862297,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6354916",
         "plex": {
           "guid": null
         },
@@ -861888,7 +862348,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6346612",
         "plex": {
           "guid": null
         },
@@ -861939,7 +862399,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6342258",
         "plex": {
           "guid": null
         },
@@ -861990,7 +862450,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6342254",
         "plex": {
           "guid": null
         },
@@ -862041,7 +862501,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6323836",
         "plex": {
           "guid": null
         },
@@ -862092,7 +862552,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6320544",
         "plex": {
           "guid": null
         },
@@ -862143,7 +862603,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6315758",
         "plex": {
           "guid": null
         },
@@ -862194,7 +862654,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6313132",
         "plex": {
           "guid": null
         },
@@ -862245,7 +862705,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6313126",
         "plex": {
           "guid": null
         },
@@ -862296,7 +862756,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6301720",
         "plex": {
           "guid": null
         },
@@ -862347,7 +862807,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6301716",
         "plex": {
           "guid": null
         },
@@ -862398,7 +862858,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6292126",
         "plex": {
           "guid": null
         },
@@ -862449,7 +862909,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6292120",
         "plex": {
           "guid": null
         },
@@ -862500,7 +862960,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6292116",
         "plex": {
           "guid": null
         },
@@ -862602,7 +863062,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6283478",
         "plex": {
           "guid": null
         },
@@ -862653,7 +863113,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6275142",
         "plex": {
           "guid": null
         },
@@ -862704,7 +863164,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt6272958",
         "plex": {
           "guid": null
         },
@@ -875674,7 +876134,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -919510,7 +919970,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt32134839",
         "plex": {
           "guid": "639ca577119a01fa27ca99f1"
         },
@@ -926135,7 +926595,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -983636,7 +984096,7 @@
         "tmdb": 18881,
         "trakt": 11597
       },
-      "year": 1998,
+      "year": 2015,
       "title": "Kite"
     }
   },
@@ -1013199,7 +1013659,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1013353,7 +1013813,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1013403,7 +1013863,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1013453,7 +1013913,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1014684,7 +1015144,7 @@
         "tmdb": 44179,
         "trakt": 29904
       },
-      "year": 1988,
+      "year": 1990,
       "title": "Demon City Shinjuku"
     }
   },
@@ -1033628,7 +1034088,7 @@
         "trakt": 307555
       },
       "year": 2018,
-      "title": "Love, Chunibyo & Other Delusions! Take On Me"
+      "title": "Love, Chunibyo & Other Delusions! Take on Me"
     }
   },
   {
@@ -1044859,7 +1045319,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -1048952,7 +1049412,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -1049007,7 +1049467,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -1049884,7 +1050344,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -1049939,7 +1050399,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -1050522,7 +1050982,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -1052923,7 +1053383,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -1056257,7 +1056717,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -1056312,7 +1056772,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -1059104,7 +1059564,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -1059159,7 +1059619,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -1064344,7 +1064804,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -1064399,7 +1064859,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -1083753,7 +1084213,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt27837137",
         "plex": {
           "guid": "649083f4b4b75eef721bd07a"
         },
@@ -1083803,7 +1084263,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt27837136",
         "plex": {
           "guid": "649083f4b4b75eef721bd097"
         },
@@ -1083853,7 +1084313,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt27837135",
         "plex": {
           "guid": "649083f4b4b75eef721bd0b4"
         },
@@ -1083903,7 +1084363,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt27837134",
         "plex": {
           "guid": "649083f4b4b75eef721bd0b5"
         },
@@ -1083953,7 +1084413,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt27837132",
         "plex": {
           "guid": "649083f4b4b75eef721bd0d2"
         },
@@ -1084053,7 +1084513,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt27837128",
         "plex": {
           "guid": "645a8e411dcafbd27b75e880"
         },
@@ -1088425,7 +1088885,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt27917158",
         "plex": {
           "guid": "6499216ce570d4e9ffedff46"
         },
@@ -1088866,7 +1089326,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt27917145",
         "plex": {
           "guid": "6499216ce570d4e9ffedff4f"
         },
@@ -1088915,7 +1089375,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt27917144",
         "plex": {
           "guid": "648f925dc97fb91f7d353eb2"
         },
@@ -1089564,7 +1090024,7 @@
     "type": "episode",
     "episode": {
       "ids": {
-        "imdb": null,
+        "imdb": "tt27917143",
         "plex": {
           "guid": "648f925dc97fb91f7d353eb3"
         },
@@ -1113065,7 +1113525,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -1113120,7 +1113580,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -1115454,7 +1115914,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1115504,7 +1115964,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1115554,7 +1116014,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1115604,7 +1116064,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1115654,7 +1116114,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1115704,7 +1116164,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1115754,7 +1116214,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1115804,7 +1116264,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1115854,7 +1116314,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1115904,7 +1116364,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1115954,7 +1116414,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1116004,7 +1116464,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1116054,7 +1116514,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1116104,7 +1116564,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1116154,7 +1116614,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1116204,7 +1116664,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1116254,7 +1116714,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1116304,7 +1116764,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1116354,7 +1116814,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1116404,7 +1116864,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1116454,7 +1116914,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1116504,7 +1116964,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1116554,7 +1117014,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1116604,7 +1117064,7 @@
         "trakt": 61377
       },
       "year": 2007,
-      "title": "Ef: A Tale Of Memories & Melodies",
+      "title": "ef - a tale of memories & melodies.",
       "aired_episodes": 24,
       "episode_run_time": [
         25
@@ -1170357,7 +1170817,7 @@
         "tvdb": 4231000,
         "trakt": 1362081
       },
-      "title": "High School Boys and Eavesdropping / High School Boys and the Cultural Festival",
+      "title": "Eavesdropping / The Cultural Festival / Counselling / Humour",
       "number": 4,
       "season": 1,
       "runtime": 24,
@@ -1170406,7 +1170866,7 @@
         "tvdb": 4231001,
         "trakt": 1361789
       },
-      "title": "High School Boys and Summer Plans",
+      "title": "Summer Plans / The Beach House / Hot Spring Balls / The Radio DJ / Summer Memories / The Train to School / Uniform and Boyfriend",
       "number": 3,
       "season": 1,
       "runtime": 24,
@@ -1170455,7 +1170915,7 @@
         "tvdb": 4231002,
         "trakt": 1361710
       },
-      "title": "High School Boys and the Morning Journey",
+      "title": "Morning Journey / Convex Mirror Girl / Friendship Power / Literary Girl 2 / Traditional Events / The Time of Childhood / Ghost Stories 2 / The Daily Life of a Lady",
       "number": 2,
       "season": 1,
       "runtime": 24,
@@ -1170504,7 +1170964,7 @@
         "tvdb": 4230970,
         "trakt": 1361650
       },
-      "title": "High School Boys and After School",
+      "title": "After School / Skirts / Ghost Stories / Female Companion / Literary Girl",
       "number": 1,
       "season": 1,
       "runtime": 24,
@@ -1180809,7 +1181269,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -1180864,7 +1181324,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -1182025,7 +1182485,7 @@
         "tvdb": 9396379,
         "trakt": 6892573
       },
-      "title": "Episode 12",
+      "title": "Finale",
       "number": 12,
       "season": 1,
       "runtime": 63,
@@ -1184408,7 +1184868,7 @@
       },
       "year": 2005,
       "title": "Doraemon",
-      "aired_episodes": 1470,
+      "aired_episodes": 1471,
       "episode_run_time": [
         22
       ],
@@ -1262408,7 +1262868,7 @@
       },
       "year": 2016,
       "title": "Signal",
-      "aired_episodes": 23,
+      "aired_episodes": 24,
       "episode_run_time": [
         70
       ],
@@ -1262462,7 +1262922,7 @@
       },
       "year": 2016,
       "title": "Signal",
-      "aired_episodes": 23,
+      "aired_episodes": 24,
       "episode_run_time": [
         70
       ],
@@ -1262516,7 +1262976,7 @@
       },
       "year": 2016,
       "title": "Signal",
-      "aired_episodes": 23,
+      "aired_episodes": 24,
       "episode_run_time": [
         70
       ],
@@ -1262570,7 +1263030,7 @@
       },
       "year": 2016,
       "title": "Signal",
-      "aired_episodes": 23,
+      "aired_episodes": 24,
       "episode_run_time": [
         70
       ],
@@ -1262624,7 +1263084,7 @@
       },
       "year": 2016,
       "title": "Signal",
-      "aired_episodes": 23,
+      "aired_episodes": 24,
       "episode_run_time": [
         70
       ],
@@ -1262678,7 +1263138,7 @@
       },
       "year": 2016,
       "title": "Signal",
-      "aired_episodes": 23,
+      "aired_episodes": 24,
       "episode_run_time": [
         70
       ],
@@ -1262732,7 +1263192,7 @@
       },
       "year": 2016,
       "title": "Signal",
-      "aired_episodes": 23,
+      "aired_episodes": 24,
       "episode_run_time": [
         70
       ],
@@ -1262786,7 +1263246,7 @@
       },
       "year": 2016,
       "title": "Signal",
-      "aired_episodes": 23,
+      "aired_episodes": 24,
       "episode_run_time": [
         70
       ],
@@ -1262840,7 +1263300,7 @@
       },
       "year": 2016,
       "title": "Signal",
-      "aired_episodes": 23,
+      "aired_episodes": 24,
       "episode_run_time": [
         70
       ],
@@ -1262894,7 +1263354,7 @@
       },
       "year": 2016,
       "title": "Signal",
-      "aired_episodes": 23,
+      "aired_episodes": 24,
       "episode_run_time": [
         70
       ],
@@ -1262948,7 +1263408,7 @@
       },
       "year": 2016,
       "title": "Signal",
-      "aired_episodes": 23,
+      "aired_episodes": 24,
       "episode_run_time": [
         70
       ],
@@ -1263002,7 +1263462,7 @@
       },
       "year": 2016,
       "title": "Signal",
-      "aired_episodes": 23,
+      "aired_episodes": 24,
       "episode_run_time": [
         70
       ],
@@ -1263056,7 +1263516,7 @@
       },
       "year": 2016,
       "title": "Signal",
-      "aired_episodes": 23,
+      "aired_episodes": 24,
       "episode_run_time": [
         70
       ],
@@ -1263110,7 +1263570,7 @@
       },
       "year": 2016,
       "title": "Signal",
-      "aired_episodes": 23,
+      "aired_episodes": 24,
       "episode_run_time": [
         70
       ],
@@ -1263164,7 +1263624,7 @@
       },
       "year": 2016,
       "title": "Signal",
-      "aired_episodes": 23,
+      "aired_episodes": 24,
       "episode_run_time": [
         70
       ],
@@ -1263218,7 +1263678,7 @@
       },
       "year": 2016,
       "title": "Signal",
-      "aired_episodes": 23,
+      "aired_episodes": 24,
       "episode_run_time": [
         70
       ],
@@ -1398526,406 +1398986,6 @@
       },
       "year": 2022,
       "title": "Glass Onion: A Knives Out Mystery"
-    }
-  },
-  {
-    "id": 10650807352,
-    "watched_at": "2025-03-14T09:32:00.000Z",
-    "action": "watch",
-    "type": "movie",
-    "movie": {
-      "ids": {
-        "imdb": "tt0232500",
-        "plex": {
-          "guid": "5d7768332ec6b5001f6bb9aa",
-          "slug": "the-fast-and-the-furious"
-        },
-        "slug": "the-fast-and-the-furious-2001",
-        "tmdb": 9799,
-        "trakt": 5058
-      },
-      "year": 2001,
-      "title": "The Fast and the Furious"
-    }
-  },
-  {
-    "id": 10650807162,
-    "watched_at": "2025-03-14T09:32:00.000Z",
-    "action": "watch",
-    "type": "movie",
-    "movie": {
-      "ids": {
-        "imdb": "tt1298650",
-        "plex": {
-          "guid": "5d77682a961905001eb91d05",
-          "slug": "pirates-of-the-caribbean-on-stranger-tides"
-        },
-        "slug": "pirates-of-the-caribbean-on-stranger-tides-2011",
-        "tmdb": 1865,
-        "trakt": 1244
-      },
-      "year": 2011,
-      "title": "Pirates of the Caribbean: On Stranger Tides"
-    }
-  },
-  {
-    "id": 10650806895,
-    "watched_at": "2025-03-14T09:32:00.000Z",
-    "action": "watch",
-    "type": "movie",
-    "movie": {
-      "ids": {
-        "imdb": "tt0101414",
-        "plex": {
-          "guid": "5d776d19fb0d55001f597b0b",
-          "slug": "beauty-and-the-beast"
-        },
-        "slug": "beauty-and-the-beast-1991",
-        "tmdb": 10020,
-        "trakt": 5245
-      },
-      "year": 1991,
-      "title": "Beauty and the Beast"
-    }
-  },
-  {
-    "id": 10650806199,
-    "watched_at": "2025-03-14T09:32:00.000Z",
-    "action": "watch",
-    "type": "movie",
-    "movie": {
-      "ids": {
-        "imdb": "tt0108052",
-        "plex": {
-          "guid": "5d7768255af944001f1f65a1",
-          "slug": "schindlers-list"
-        },
-        "slug": "schindler-s-list-1993",
-        "tmdb": 424,
-        "trakt": 336
-      },
-      "year": 1993,
-      "title": "Schindler's List"
-    }
-  },
-  {
-    "id": 10650806189,
-    "watched_at": "2025-03-14T09:32:00.000Z",
-    "action": "watch",
-    "type": "movie",
-    "movie": {
-      "ids": {
-        "imdb": "tt4881806",
-        "plex": {
-          "guid": "5d9f3cbfadeb7a0021ce9637",
-          "slug": "jurassic-world-fallen-kingdom"
-        },
-        "slug": "jurassic-world-fallen-kingdom-2018",
-        "tmdb": 351286,
-        "trakt": 222216
-      },
-      "year": 2018,
-      "title": "Jurassic World: Fallen Kingdom"
-    }
-  },
-  {
-    "id": 10650806176,
-    "watched_at": "2025-03-14T09:32:00.000Z",
-    "action": "watch",
-    "type": "movie",
-    "movie": {
-      "ids": {
-        "imdb": "tt0338013",
-        "plex": {
-          "guid": "5d776824880197001ec901aa",
-          "slug": "eternal-sunshine-of-the-spotless-mind"
-        },
-        "slug": "eternal-sunshine-of-the-spotless-mind-2004",
-        "tmdb": 38,
-        "trakt": 29
-      },
-      "year": 2004,
-      "title": "Eternal Sunshine of the Spotless Mind"
-    }
-  },
-  {
-    "id": 10650806092,
-    "watched_at": "2025-03-14T09:32:00.000Z",
-    "action": "watch",
-    "type": "movie",
-    "movie": {
-      "ids": {
-        "imdb": "tt2975590",
-        "plex": {
-          "guid": "5d776a3cad5437001f7769e8",
-          "slug": "batman-v-superman-dawn-of-justice"
-        },
-        "slug": "batman-v-superman-dawn-of-justice-2016",
-        "tmdb": 209112,
-        "trakt": 129583
-      },
-      "year": 2016,
-      "title": "Batman v Superman: Dawn of Justice"
-    }
-  },
-  {
-    "id": 10650805777,
-    "watched_at": "2025-03-14T09:32:00.000Z",
-    "action": "watch",
-    "type": "movie",
-    "movie": {
-      "ids": {
-        "imdb": "tt0780504",
-        "plex": {
-          "guid": "5d7768a6594b2b001e691db7",
-          "slug": "drive-2011"
-        },
-        "slug": "drive-2011",
-        "tmdb": 64690,
-        "trakt": 46736
-      },
-      "year": 2011,
-      "title": "Drive"
-    }
-  },
-  {
-    "id": 10650805750,
-    "watched_at": "2025-03-14T09:32:00.000Z",
-    "action": "watch",
-    "type": "movie",
-    "movie": {
-      "ids": {
-        "imdb": "tt0268380",
-        "plex": {
-          "guid": "5d776826eb5d26001f1dd403",
-          "slug": "ice-age"
-        },
-        "slug": "ice-age-2002",
-        "tmdb": 425,
-        "trakt": 337
-      },
-      "year": 2002,
-      "title": "Ice Age"
-    }
-  },
-  {
-    "id": 10650805731,
-    "watched_at": "2025-03-14T09:32:00.000Z",
-    "action": "watch",
-    "type": "movie",
-    "movie": {
-      "ids": {
-        "imdb": "tt0209144",
-        "plex": {
-          "guid": "5d776d1796b655001fe3f324",
-          "slug": "memento-2000"
-        },
-        "slug": "memento-2000",
-        "tmdb": 77,
-        "trakt": 47
-      },
-      "year": 2000,
-      "title": "Memento"
-    }
-  },
-  {
-    "id": 10650805699,
-    "watched_at": "2025-03-14T09:31:00.000Z",
-    "action": "watch",
-    "type": "movie",
-    "movie": {
-      "ids": {
-        "imdb": "tt9764362",
-        "plex": {
-          "guid": "5d7770d1b2739400200ea443",
-          "slug": "the-menu-2022"
-        },
-        "slug": "the-menu-2022",
-        "tmdb": 593643,
-        "trakt": 439843
-      },
-      "year": 2022,
-      "title": "The Menu"
-    }
-  },
-  {
-    "id": 10650805675,
-    "watched_at": "2025-03-14T09:31:00.000Z",
-    "action": "watch",
-    "type": "movie",
-    "movie": {
-      "ids": {
-        "imdb": "tt0167404",
-        "plex": {
-          "guid": "5d7768274de0ee001fcc8cc3",
-          "slug": "the-sixth-sense"
-        },
-        "slug": "the-sixth-sense-1999",
-        "tmdb": 745,
-        "trakt": 590
-      },
-      "year": 1999,
-      "title": "The Sixth Sense"
-    }
-  },
-  {
-    "id": 10650805630,
-    "watched_at": "2025-03-14T09:31:00.000Z",
-    "action": "watch",
-    "type": "movie",
-    "movie": {
-      "ids": {
-        "imdb": "tt0120689",
-        "plex": {
-          "guid": "5d776826961905001eb90fce",
-          "slug": "the-green-mile"
-        },
-        "slug": "the-green-mile-1999",
-        "tmdb": 497,
-        "trakt": 390
-      },
-      "year": 1999,
-      "title": "The Green Mile"
-    }
-  },
-  {
-    "id": 10650805527,
-    "watched_at": "2025-03-14T09:31:00.000Z",
-    "action": "watch",
-    "type": "movie",
-    "movie": {
-      "ids": {
-        "imdb": "tt13433802",
-        "plex": {
-          "guid": "5faab9ac50a0c1002de93de0",
-          "slug": "a-quiet-place-day-one"
-        },
-        "slug": "a-quiet-place-day-one-2024",
-        "tmdb": 762441,
-        "trakt": 600962
-      },
-      "year": 2024,
-      "title": "A Quiet Place: Day One"
-    }
-  },
-  {
-    "id": 10650805232,
-    "watched_at": "2025-03-14T09:31:00.000Z",
-    "action": "watch",
-    "type": "movie",
-    "movie": {
-      "ids": {
-        "imdb": "tt0343818",
-        "plex": {
-          "guid": "5d77682a54f42c001f8c30b0",
-          "slug": "i-robot"
-        },
-        "slug": "i-robot-2004",
-        "tmdb": 2048,
-        "trakt": 1406
-      },
-      "year": 2004,
-      "title": "I, Robot"
-    }
-  },
-  {
-    "id": 10650805175,
-    "watched_at": "2025-03-14T09:31:00.000Z",
-    "action": "watch",
-    "type": "movie",
-    "movie": {
-      "ids": {
-        "imdb": "tt1951265",
-        "plex": {
-          "guid": "5d7769957a53e9001e6ea3b3",
-          "slug": "the-hunger-games-mockingjay-part-1"
-        },
-        "slug": "the-hunger-games-mockingjay-part-1-2014",
-        "tmdb": 131631,
-        "trakt": 89542
-      },
-      "year": 2014,
-      "title": "The Hunger Games: Mockingjay - Part 1"
-    }
-  },
-  {
-    "id": 10650805147,
-    "watched_at": "2025-03-14T09:31:00.000Z",
-    "action": "watch",
-    "type": "movie",
-    "movie": {
-      "ids": {
-        "imdb": "tt0088247",
-        "plex": {
-          "guid": "5d776824151a60001f24a29e",
-          "slug": "the-terminator"
-        },
-        "slug": "the-terminator-1984",
-        "tmdb": 218,
-        "trakt": 177
-      },
-      "year": 1984,
-      "title": "The Terminator"
-    }
-  },
-  {
-    "id": 10650804956,
-    "watched_at": "2025-03-14T09:31:00.000Z",
-    "action": "watch",
-    "type": "movie",
-    "movie": {
-      "ids": {
-        "imdb": "tt0770828",
-        "plex": {
-          "guid": "5d776889decfcd001f2ebda5",
-          "slug": "man-of-steel"
-        },
-        "slug": "man-of-steel-2013",
-        "tmdb": 49521,
-        "trakt": 34507
-      },
-      "year": 2013,
-      "title": "Man of Steel"
-    }
-  },
-  {
-    "id": 10650804801,
-    "watched_at": "2025-03-14T09:31:00.000Z",
-    "action": "watch",
-    "type": "movie",
-    "movie": {
-      "ids": {
-        "imdb": "tt0470752",
-        "plex": {
-          "guid": "5d776ac596b655001fdf8e0f",
-          "slug": "ex-machina"
-        },
-        "slug": "ex-machina-2015",
-        "tmdb": 264660,
-        "trakt": 163375
-      },
-      "year": 2015,
-      "title": "Ex Machina"
-    }
-  },
-  {
-    "id": 10650804641,
-    "watched_at": "2025-03-14T09:31:00.000Z",
-    "action": "watch",
-    "type": "movie",
-    "movie": {
-      "ids": {
-        "imdb": "tt0351283",
-        "plex": {
-          "guid": "5d776828961905001eb919e2",
-          "slug": "madagascar"
-        },
-        "slug": "madagascar-2005",
-        "tmdb": 953,
-        "trakt": 792
-      },
-      "year": 2005,
-      "title": "Madagascar"
     }
   }
 ]

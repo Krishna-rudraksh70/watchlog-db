@@ -47,14 +47,15 @@
   {
     "name": "Grand Theft Auto IV",
     "status": "finished",
-    "hours": "29 (17+5+7)",
+    "hours": 29,
+    "subHours": "17+5+7",
     "startDate": "2026-10-31",
     "endDate": "2026-11-14",
     "color": "#d63af9",
     "description": "Grand Theft Auto IV is an action adventure game developed by Rockstar North and published by Rockstar Games, released on 2008. Played in third person in an open world Liberty City, inspired by New York, it follows Niko Bellic, an Eastern European war veteran who arrives chasing the American Dream promised by his cousin Roman only to be pulled into the criminal underworld while confronting his past. The game explores loyalty, revenge and disillusionment with a grounded, gritty tone.\nThe Lost and Damned, released on 17 February 2009 is the first expansion. It follows Johnny Klebitz, vice president of The Lost motorcycle club as tensions within the gang turn brotherhood into open conflict.\nbThe Ballad of Gay Tony, released on 29 October 2009 is the second expansion. It follows Luis Lopez, bodyguard and business partner of nightclub owner Tony Prince in a louder and more extravagant story of debts, clubs and over the top missions that crosses paths with Niko and Johnny.",
     "subDetails": {
       "Platform": "PC",
-      "Progress": "Main story both ending + The Lost and Damned + The Ballad of Gay Tony",
+      "Progress": "Story both ending + The Lost and Damned + The Ballad of Gay Tony",
       "Rating": "8.1/10",
       "Note": "Came to Liberty City expecting the American Dream and got Roman's tiny dirty apartment instead. Niko's story felt heavier than I expected from GTA with choices. The driving felt like steering a boat at first but it slowly grew on me and Roman calling to go bowling became a side quest of its own. The Lost and Damned brought a grimy biker mood full of brotherhood and betrayal then The Ballad of Gay Tony flipped it into neon nightclubs, parachutes and pure chaos. Seeing all three stories cross paths made the city feel connected and excited."
     }
@@ -62,14 +63,15 @@
   {
     "name": "Pragmata",
     "status": "finished",
-    "hours": "17 (13+4)",
+    "hours": 17,
+    "subHours": "13+4",
     "startDate": "2026-11-07",
     "endDate": "2026-11-24",
     "color": "#38bdf8",
     "description": "Pragmata is a science fiction action adventure game developed and published by Capcom released on 17 April 2026. Played in third person, it is set in the near future on a lunar research station controlled by a hostile AI. It follows Hugh Williams, a member of a team sent to investigate after contact with the station is lost and Diana, an android girl who saves him after he is badly injured. Together they try to escape and return to Earth. Combat has you control both at once with Diana hacking enemies to expose their weaknesses while Hugh shoots and dodges using his suit thrusters. The game explores trust, companionship and what it means to be human with Android, centred on the bond that grows between the pair.",
     "subDetails": {
       "Platform": "PC",
-      "Progress": "Main Story + MKII (Extension)",
+      "Progress": "Story + MKII (Extension)",
       "Rating": "8.7/10",
       "Note": "Landed on the moon expecting a sci-fi shooter and ended up with the best little partner riding on my back. Hacking while shooting and dodging melted my brain at first but once it clicked every fight felt like a fast puzzle. The cold and empty station made the quiet moments with Diana feel even warmer. Came for the sci-fi robots and thrusters, stayed for the father and daughter bond."
     }
@@ -77,7 +79,8 @@
   {
     "name": "Silent Hill 2 Remake",
     "status": "finished",
-    "hours": "30 (17+13)",
+    "hours": 30,
+    "subHours": "17+13",
     "startDate": "2026-09-27",
     "endDate": "2026-11-07",
     "color": "#7a8b7f",
@@ -92,14 +95,15 @@
   {
     "name": "Control",
     "status": "finished",
-    "hours": "21 (13+5+3)",
+    "hours": 21,
+    "subHours": "13+5+3",
     "startDate": "2026-11-27",
     "endDate": "2026-12-01",
     "color": "#e63022",
     "description": "Control is an action-adventure game developed by Remedy Entertainment and published by 505 Games, released on 27 August 2019. Played in third person, it follows Jesse Faden who arrives at the Federal Bureau of Control, a secret U.S. government agency, while searching for her missing brother. There, a hostile force known as the Hiss has invaded the Bureau's shifting headquarters and Jesse, unexpectedly made its new Director, must use a transforming weapon and supernatural abilities to fight back while uncovering the truth about her past. The story explores power, the unknown and the strangeness hidden within ordinary things, favouring surreal, unsettling mystery over straightforward explanations.\nThe Foundation, released on 26 March 2020 is the first expansion. It takes Jesse deep beneath the headquarters to the cavernous bedrock on which it rests, where damage to a structure called the Nail threatens to tear reality apart. As she works to repair it, she follows the trail of Helen Marshall, the Bureau's Head of Operations, gains new abilities to shape the rock around her and learns more about the organisation's buried history.\nAWE, released on 27 August 2020 is the second expansion and a crossover with Alan Wake. Jesse enters the long-sealed Investigations Sector, where Dr. Emil Hartman, transformed into a monstrous creature by a dark presence, stalks the shadows. Using light to survive, she investigates events tied to the missing writer Alan Wake and the town of Bright Falls.",
     "subDetails": {
       "Platform": "PC",
-      "Progress": "Main story + The foundation + AWE",
+      "Progress": "Story + The foundation + AWE",
       "Rating": "8.5/10",
       "Note": "I thought this was going to be a family search find brother, done. Instead I ended up running back and forth all over the Bureau with the Hiss everywhere. The more files and recordings I collected, the further I drifted from looking for brother and the more I wanted to know what this mystery was and what kind of place had been built around it.\nClaiming all that power was cool but facing my own self in the mirror world fascinated me even more. I liked the ritual chanting that followed me along the halls and into every corner. And Ahti, the janitor... he is everywhere?\nClaiming the Altered Items was a good part too. The Ashtray Maze was a fascinating run though I don't think it even needed the music. The place was strange enough on its own.\nThen The Foundation really dug into the mystery, while AWE brought the excitement for crossover. By the end, between all the secrets and strange corners, I'd forgotten I came here to search for brother."
     }
@@ -107,16 +111,17 @@
   {
     "name": "Alan Wake 2",
     "status": "finished",
-    "hours": "27 (23+2+2)",
+    "hours": 27,
+    "subHours": "23+2+2",
     "startDate": "2026-11-27",
     "endDate": "2026-12-06",
     "color": "#b23a48",
     "description": "Alan Wake 2 is a survival horror game developed by Remedy Entertainment and published by Epic Games Publishing, released on 27 October 2023. Played in third person, it follows two characters: Saga Anderson, an FBI agent investigating ritualistic murders in the town of Bright Falls and Alan Wake, a writer who has been trapped for 13 years in a nightmarish realm called the Dark Place. As Alan tries to write his way out, his story begins to reshape reality around Saga. The game explores fiction, fear and the blurred line between the two, favouring slow building dread and surreal mystery.\nNight Springs, released on 8 June 2024 is the first expansion. It presents self contained episodes of the fictional TV show Night Springs, putting familiar faces from Remedy's worlds into strange and often playful alternate stories in 3 episodes.\nThe Lake House, released on 22 October 2024 is the second expansion. It centres on a secretive government research facility on the shore of Cauldron Lake, where something has gone terribly wrong. Agent Estevez of the Federal Bureau of Control investigates bringing the story even closer to Control.\n",
     "subDetails": {
       "Platform": "PC",
-      "Progress": "Main story + Night springs (3) + The lake house",
+      "Progress": "Story + Night springs (3) + The lake house",
       "Rating": "8.8/10",
-      "Note": "Started out nakes man ass POV then chasing a murder case in Bright Falls and got added supernatural in crime thriller experience then ended up not knowing what was real and what was just part of the story. Switching between Saga's case board and Alan's twisted Dark Place kept both sides fresh and that musical chapter was pure madness on my ear. Every enemy in the dark made my flashlight batteries feel precious. Night Springs was a weird, fun break specially the first one then The Lake House dragged me right back into the control. Finsihkng side doll quest was too much running and hassle."
+      "Note": "Started out naked man ass POV then chasing a murder case in Bright Falls and got added supernatural in crime thriller experience then ended up not knowing what was real and what was just part of the story. Switching between Saga's case board and Alan's twisted Dark Place kept both sides fresh and that musical chapter was pure madness on my ear. Every enemy in the dark made my flashlight batteries feel precious. Night Springs was a weird, fun break specially the first one then The Lake House dragged me right back into the control. Finsihkng side doll quest was too much running and hassle."
     }
   },
   {
@@ -166,8 +171,8 @@
   },
   {
     "name": "Devotion",
-    "status": "playing",
-    "hours": 0,
+    "status": "finished",
+    "hours": 2,
     "startDate": "2026-12-27",
     "endDate": "2026-12-27",
     "color": "#FF8A70",
@@ -196,17 +201,18 @@
   },
   {
     "name": "Resident Evil 7: Biohazard",
-    "status": "wishlist",
-    "hours": 0,
-    "startDate": "",
-    "endDate": "",
+    "status": "playing",
+    "hours": 9,
+    "subHours": ".20 + .34 + .25 + .25 + .30 + .27 + .90 + 2",
+    "startDate": "2026-12-28",
+    "endDate": "2027-01-01",
     "color": "#9AA0A6",
     "description": "Resident Evil 7: Biohazard is a survival horror game developed and published by Capcom released on 24 January 2017. Played in first person, it follows Ethan Winters who searches for his missing wife Mia at a rundown Louisiana plantation and is trapped by the Baker family.",
     "subDetails": {
       "Platform": "PC",
-      "Progress": "Haven't purchased",
-      "Rating": "",
-      "Note": ""
+      "Progress": "Story + Banned Footage (Daughters + Nightmare + Bedroom + 21) + Jack's 55th Birthday + Ethan Must Die + End of Zoe + Not a Hero",
+      "Rating": "8.6",
+      "Note": "From missing wife to got welcomed to the family in the worst way. It could have beem rescue mission turned but turn into pure survival horror with jack can't stay dead Marguerite and her Syphilis bugs and Lucas playing sick games until the mold and Eveline finally made sense of all. First person made every hallway and creaking door way too clustrophobic and every resource needed later. Banned Footage is final puzzle piceces: Daughters showed how it all went wrong, Bedroom tight puzzle solving, Nightmare was nonstop hunting and 21 is a torture card game. Jack's 55th Birthday was a weird break while Ethan Must Die a short speed run. End of Zoe boxing match through swamp and Not a Hero final piece to set hunt down Lucas with Unmbrella co internal connection."
     }
   },
   {
@@ -245,7 +251,7 @@
     "hours": 0,
     "startDate": "",
     "endDate": "",
-    "color": "",
+    "color": "#ff1493",
     "description": "The Evil Within 2 is a survival horror game developed by Tango Gameworks and published by Bethesda Softworks released on 13 October 2017. It follows Sebastian Castellanos as he enters the simulated town of Union to rescue his daughter Lily, mixing open exploration with stealth and combat.",
     "subDetails": {
       "Platform": "PC",

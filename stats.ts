@@ -1,7 +1,7 @@
 const movies = {
-  plays:   4522+107,
-  watched: 4522+107,
-  minutes: 490718+10766,
+  plays:   4540+107,
+  watched: 4540+107,
+  minutes: 492466+10766,
 };
 
 const shows = {
@@ -9,9 +9,9 @@ const shows = {
 };
 
 const episodes = {
-  plays:   59754+9,
-  watched: 59754+9,
-  minutes: 1502925+473,
+  plays:   59756+9,
+  watched: 59756+9,
+  minutes: 1502975+473,
 };
 
 const totalMinutes = movies.minutes + episodes.minutes;
